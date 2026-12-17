@@ -1,0 +1,63 @@
+# Renders every Pamiri letter in every font with each platform's own text engine and
+# publishes the results to the "test-results" branch (summary + contact sheets).
+name: platform-tests
+on:
+  push:
+    branches: [main]
+    paths: ["fonts/**", "tests/**", ".github/workflows/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  render:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install numpy scipy pillow uharfbuzz freetype-py
+      - name: Linux (HarfBuzz + FreeType)
+        if: runner.os == 'Linux'
+        run: |
+          bash fonts/Install/install-linux.sh
+          for f in $(find fonts/Desktop -name '*.ttf' | sort); do python tests/render_linux.py "$f" tests/strings.txt "render/$(basename "$f" .ttf)"; done
+          python tests/analyze.py render tests/forms.json tests/strings.txt linux results
+      - name: Windows (install script + WPF text engine)
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: |
+          powershell -ExecutionPolicy Bypass -File fonts\Install\install-windows.ps1
+          $n = (Get-ItemProperty "HKCU:\Software\Microsoft\Windows NT\CurrentVersion\Fonts").PSObject.Properties | Where-Object { $_.Name -like "*Pomeri*" } | Measure-Object
+          "Registered Pomeri fonts: $($n.Count)" | Tee-Object -FilePath install-check.txt
+          powershell -Sta -ExecutionPolicy Bypass -File tests\render_windows.ps1 fonts\Desktop tests\strings.txt render
+          python tests\analyze.py render tests\forms.json tests\strings.txt windows results
+          Copy-Item install-check.txt results\
+      - name: macOS (install script + CoreText)
+        if: runner.os == 'macOS'
+        run: |
+          bash fonts/Install/install-macos.command
+          echo "Installed Pomeri fonts: $(ls ~/Library/Fonts | grep -ci pomeri)" | tee install-check.txt
+          swiftc -O tests/render_macos.swift -o render_macos
+          find fonts/Desktop -name '*.ttf' | sort | while read f; do ./render_macos "$f" tests/strings.txt "render/$(basename "$f" .ttf)"; done
+          python tests/analyze.py render tests/forms.json tests/strings.txt macos results
+          cp install-check.txt results/
+      - uses: actions/upload-artifact@v4
+        with: { name: "results-${{ runner.os }}", path: results }
+  publish:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: all }
+      - name: Push results to the test-results branch
+        run: |
+          git init -q out && cd out && git checkout -q -b test-results
+          cp -r ../all/* . && cat results-*/summary-*.md > SUMMARY.md 2>/dev/null || true
+          git add -A && git -c user.name="pomeri-tests" -c user.email="actions@github.com" commit -qm "Platform test results ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" test-results
+          cat SUMMARY.md >> "$GITHUB_STEP_SUMMARY"

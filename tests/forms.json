@@ -1,0 +1,835 @@
+[
+{
+"text": "A",
+"base": "A",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "a",
+"base": "a",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "Ā",
+"base": "A",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "ā",
+"base": "a",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "B",
+"base": "B",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "b",
+"base": "b",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "C",
+"base": "C",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "c",
+"base": "c",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "Č",
+"base": "C",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "č",
+"base": "c",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "D",
+"base": "D",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "d",
+"base": "d",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "E",
+"base": "E",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "e",
+"base": "e",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "Ě",
+"base": "E",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "ě",
+"base": "e",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "F",
+"base": "F",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "f",
+"base": "f",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "F̌",
+"base": "F",
+"marks": 1,
+"exempt": false,
+"sequence": true
+},
+{
+"text": "f̌",
+"base": "f",
+"marks": 1,
+"exempt": false,
+"sequence": true
+},
+{
+"text": "G",
+"base": "G",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "g",
+"base": "g",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "Ǧ",
+"base": "G",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "ǧ",
+"base": "g",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "H",
+"base": "H",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "h",
+"base": "h",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "I",
+"base": "I",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "i",
+"base": "i",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "Ī",
+"base": "I",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "ī",
+"base": "ı",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "J",
+"base": "J",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "j",
+"base": "j",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "K",
+"base": "K",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "k",
+"base": "k",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "L",
+"base": "L",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "l",
+"base": "l",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "M",
+"base": "M",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "m",
+"base": "m",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "N",
+"base": "N",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "n",
+"base": "n",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "O",
+"base": "O",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "o",
+"base": "o",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "P",
+"base": "P",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "p",
+"base": "p",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "Q",
+"base": "Q",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "q",
+"base": "q",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "R",
+"base": "R",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "r",
+"base": "r",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "S",
+"base": "S",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "s",
+"base": "s",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "Š",
+"base": "S",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "š",
+"base": "s",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "T",
+"base": "T",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "t",
+"base": "t",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "Ŧ",
+"base": "Ŧ",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "ŧ",
+"base": "ŧ",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "U",
+"base": "U",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "u",
+"base": "u",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "Ū",
+"base": "U",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "ū",
+"base": "u",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "Ü",
+"base": "U",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "ü",
+"base": "u",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "V",
+"base": "V",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "v",
+"base": "v",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "W",
+"base": "W",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "w",
+"base": "w",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "X",
+"base": "X",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "x",
+"base": "x",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "X̌",
+"base": "X",
+"marks": 1,
+"exempt": false,
+"sequence": true
+},
+{
+"text": "x̌",
+"base": "x",
+"marks": 1,
+"exempt": false,
+"sequence": true
+},
+{
+"text": "Y",
+"base": "Y",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "y",
+"base": "y",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "Z",
+"base": "Z",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "z",
+"base": "z",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "Ž",
+"base": "Z",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "ž",
+"base": "z",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "Ƶ",
+"base": "Ƶ",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "ƶ",
+"base": "ƶ",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "Ȥ",
+"base": "Ȥ",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "ȥ",
+"base": "ȥ",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "ʼ",
+"base": "ʼ",
+"marks": 0,
+"exempt": true,
+"sequence": false
+},
+{
+"text": "Ė",
+"base": "E",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "ė",
+"base": "e",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "Ǐ",
+"base": "I",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "ǐ",
+"base": "ı",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "Ķ",
+"base": "K",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "ķ",
+"base": "k",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "Ģ",
+"base": "G",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "ģ",
+"base": "g",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "J̣",
+"base": "J",
+"marks": 1,
+"exempt": false,
+"sequence": true
+},
+{
+"text": "j̣",
+"base": "j",
+"marks": 1,
+"exempt": false,
+"sequence": true
+},
+{
+"text": "Ń",
+"base": "N",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "ń",
+"base": "n",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "Ḷ",
+"base": "L",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "ḷ",
+"base": "l",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "Ṛ",
+"base": "R",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "ṛ",
+"base": "r",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "Ṭ",
+"base": "T",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "ṭ",
+"base": "t",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "Ḍ",
+"base": "D",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "ḍ",
+"base": "d",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "Č̣",
+"base": "C",
+"marks": 2,
+"exempt": false,
+"sequence": true
+},
+{
+"text": "č̣",
+"base": "c",
+"marks": 2,
+"exempt": false,
+"sequence": true
+},
+{
+"text": "Ṣ",
+"base": "S",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "ṣ",
+"base": "s",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "Ẓ",
+"base": "Z",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "ẓ",
+"base": "z",
+"marks": 1,
+"exempt": false,
+"sequence": false
+},
+{
+"text": "K̊",
+"base": "K",
+"marks": 1,
+"exempt": false,
+"sequence": true
+},
+{
+"text": "k̊",
+"base": "k",
+"marks": 1,
+"exempt": false,
+"sequence": true
+},
+{
+"text": "G̊",
+"base": "G",
+"marks": 1,
+"exempt": false,
+"sequence": true
+},
+{
+"text": "g̊",
+"base": "g",
+"marks": 1,
+"exempt": false,
+"sequence": true
+},
+{
+"text": "Q̊",
+"base": "Q",
+"marks": 1,
+"exempt": false,
+"sequence": true
+},
+{
+"text": "q̊",
+"base": "q",
+"marks": 1,
+"exempt": false,
+"sequence": true
+},
+{
+"text": "X̊",
+"base": "X",
+"marks": 1,
+"exempt": false,
+"sequence": true
+},
+{
+"text": "x̊",
+"base": "x",
+"marks": 1,
+"exempt": false,
+"sequence": true
+},
+{
+"text": "X̌̊",
+"base": "X",
+"marks": 2,
+"exempt": false,
+"sequence": true
+},
+{
+"text": "x̌̊",
+"base": "x",
+"marks": 2,
+"exempt": false,
+"sequence": true
+},
+{
+"text": "Ǧ̊",
+"base": "G",
+"marks": 2,
+"exempt": false,
+"sequence": true
+},
+{
+"text": "ǧ̊",
+"base": "g",
+"marks": 2,
+"exempt": false,
+"sequence": true
+}
+]
