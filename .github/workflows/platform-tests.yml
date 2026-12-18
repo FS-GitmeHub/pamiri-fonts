@@ -26,16 +26,18 @@ jobs:
           bash fonts/Install/install-linux.sh
           for f in $(find fonts/Desktop -name '*.ttf' | sort); do python tests/render_linux.py "$f" tests/strings.txt "render/$(basename "$f" .ttf)"; done
           python tests/analyze.py render tests/forms.json tests/strings.txt linux results
-      - name: Windows (install script + WPF text engine)
+      - name: Windows (install script + WPF/DirectWrite text engine)
         if: runner.os == 'Windows'
         shell: powershell
         run: |
+          New-Item -ItemType Directory -Force -Path results | Out-Null
           powershell -ExecutionPolicy Bypass -File fonts\Install\install-windows.ps1
-          $n = (Get-ItemProperty "HKCU:\Software\Microsoft\Windows NT\CurrentVersion\Fonts").PSObject.Properties | Where-Object { $_.Name -like "*Pomeri*" } | Measure-Object
-          "Registered Pomeri fonts: $($n.Count)" | Tee-Object -FilePath install-check.txt
-          powershell -Sta -ExecutionPolicy Bypass -File tests\render_windows.ps1 fonts\Desktop tests\strings.txt render
-          python tests\analyze.py render tests\forms.json tests\strings.txt windows results
-          Copy-Item install-check.txt results\
+          if ($LASTEXITCODE -ne 0) { throw "installer failed" }
+          $reg = (Get-ItemProperty "HKCU:\Software\Microsoft\Windows NT\CurrentVersion\Fonts").PSObject.Properties | Where-Object { $_.Name -like "*Pomeri*" } | Measure-Object
+          $fam = powershell -NoProfile -Command "Add-Type -AssemblyName System.Drawing; ((New-Object System.Drawing.Text.InstalledFontCollection).Families | Where-Object { `$_.Name -like '*Pomeri*' } | Measure-Object).Count"
+          "Installer: $($reg.Count) font files registered; Windows lists $fam Pomeri font families" | Tee-Object -FilePath results\install-check.txt
+          powershell -Sta -ExecutionPolicy Bypass -File tests\windows\test-windows.ps1 -FontsDir fonts\Desktop -OutDir results -NoOpen
+          if ($LASTEXITCODE -ne 0) { throw "test failed to run" }
       - name: macOS (install script + CoreText)
         if: runner.os == 'macOS'
         run: |
