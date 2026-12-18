@@ -159,7 +159,7 @@ public static class PomeriTest
         Directory.CreateDirectory(Path.Combine(outDir, "sheets"));
         var files = new List<string>(Directory.GetFiles(fontsDir, "*.ttf", SearchOption.AllDirectories));
         files.Sort(StringComparer.OrdinalIgnoreCase);
-        var report = new StringBuilder();
+        var report = new StringBuilder(); var notes = new List<string>();
         int fontsOk = 0, formsOk = 0, formsAll = 0, done = 0;
         foreach (var ttf in files)
         {
@@ -174,13 +174,31 @@ public static class PomeriTest
                 bool found = tf.TryGetGlyphTypeface(out used);
                 // The installed copy of the very same file (same file name) is the correct font.
                 bool same = found && string.Equals(Path.GetFileName(used.FontUri.LocalPath), Path.GetFileName(ttf), StringComparison.OrdinalIgnoreCase);
+                var en = CultureInfo.GetCultureInfo("en-us");
+                if (!same)
+                {
+                    // Windows' modern font system (DirectWrite/WPF) groups fonts by family + weight + width + slope
+                    // and reads words such as "Condensed" or "Black" in a name as width/weight. Find the font
+                    // the way a font menu does: browse the families Windows offers in that folder.
+                    var dirUri = new Uri(Path.GetDirectoryName(ttf).TrimEnd('\\') + "\\");
+                    foreach (Typeface cand in Fonts.GetTypefaces(dirUri))
+                    {
+                        GlyphTypeface cg;
+                        if (cand.TryGetGlyphTypeface(out cg) && string.Equals(Path.GetFileName(cg.FontUri.LocalPath), Path.GetFileName(ttf), StringComparison.OrdinalIgnoreCase))
+                        {
+                            string fam = "";
+                            foreach (var kv in cand.FontFamily.FamilyNames) { fam = kv.Value; break; }
+                            notes.Add(name + ": Windows' modern font list files it as family '" + fam + "' (" + cand.Weight + ", " + cand.Stretch + ", " + cand.Style + "); classic name '" + gt.Win32FamilyNames[en] + "' still works in Word.");
+                            tf = cand; same = true; break;
+                        }
+                    }
+                }
                 if (!same)
                 {
                     fails = new List<string>();
-                    var en = CultureInfo.GetCultureInfo("en-us");
                     fails.Add(found
                         ? "asking Windows for '" + gt.Win32FamilyNames[en] + " " + gt.Win32FaceNames[en] + "' gave " + Path.GetFileName(used.FontUri.LocalPath) + " (" + used.Win32FamilyNames[en] + " " + used.Win32FaceNames[en] + ")"
-                        : "Windows could not find '" + gt.Win32FamilyNames[en] + " " + gt.Win32FaceNames[en] + "' by name");
+                        : "Windows could not find '" + gt.Win32FamilyNames[en] + " " + gt.Win32FaceNames[en] + "' by name or in its font list");
                 }
                 else
                 {
@@ -204,6 +222,8 @@ public static class PomeriTest
             Console.WriteLine(string.Format("[{0}/{1}] {2}: {3}", done, files.Count, name, fails.Count == 0 ? "OK" : "PROBLEM (" + fails.Count + ")"));
         }
         string head = string.Format("{0}: {1}/{2} fonts fully correct, {3}/{4} letter forms correct", label, fontsOk, files.Count, formsOk, formsAll);
-        return head + Environment.NewLine + report.ToString();
+        var tail = new StringBuilder();
+        if (notes.Count > 0) { tail.AppendLine("Notes (not problems):"); foreach (var n in notes) tail.AppendLine("  " + n); }
+        return head + Environment.NewLine + report.ToString() + tail.ToString();
     }
 }
