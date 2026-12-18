@@ -1,4 +1,4 @@
-# Pomeri Fonts 1.2
+# Pomeri Fonts 1.2.1
 
 80 font families, 266 font files, each extended with the complete New Pamiri alphabet: the 43
 letters of the Shughni–Rushani–Sarikoli group and every extra letter of the other Pamiri languages

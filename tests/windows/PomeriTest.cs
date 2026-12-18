@@ -171,10 +171,16 @@ public static class PomeriTest
                 GlyphTypeface gt;
                 var tf = LoadTypeface(ttf, out gt);
                 GlyphTypeface used;
-                if (!tf.TryGetGlyphTypeface(out used) || !string.Equals(used.FontUri.LocalPath, gt.FontUri.LocalPath, StringComparison.OrdinalIgnoreCase))
+                bool found = tf.TryGetGlyphTypeface(out used);
+                // The installed copy of the very same file (same file name) is the correct font.
+                bool same = found && string.Equals(Path.GetFileName(used.FontUri.LocalPath), Path.GetFileName(ttf), StringComparison.OrdinalIgnoreCase);
+                if (!same)
                 {
                     fails = new List<string>();
-                    fails.Add("Windows picked a different font file for this name/style");
+                    var en = CultureInfo.GetCultureInfo("en-us");
+                    fails.Add(found
+                        ? "asking Windows for '" + gt.Win32FamilyNames[en] + " " + gt.Win32FaceNames[en] + "' gave " + Path.GetFileName(used.FontUri.LocalPath) + " (" + used.Win32FamilyNames[en] + " " + used.Win32FaceNames[en] + ")"
+                        : "Windows could not find '" + gt.Win32FamilyNames[en] + " " + gt.Win32FaceNames[en] + "' by name");
                 }
                 else
                 {
