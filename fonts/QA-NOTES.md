@@ -17,3 +17,6 @@ presence, clearance and two-armed V shape; their exact symmetry is left to visua
 Note for Windows: its modern font list files Barlow Condensed / Semi Condensed Pomeri under "Barlow Pomeri"
 (as a width) and Archivo Black Pomeri under "Archivo Pomeri" (as a weight), exactly as with the original
 Google Fonts. Word and other programs still list them under their full names.
+
+User check (23 Dec 2026, FS, own Windows PC): install-windows.ps1 installed the fonts; in Microsoft Word,
+Pomeri Sans shows f̌ow x̌ac ǧāc daȥƶ zoǧnül with clean accents, and Ctrl+I gives the real italic.
