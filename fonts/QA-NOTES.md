@@ -46,3 +46,14 @@ Windows' modern font list also files Wanj Condensed (Roboto Condensed) and Sucho
 Kharagh (new): all 4 styles pass; every accent keeps at least 2% of the font size clear of its letter.
 Renamed families: only their names changed; the letters are byte-for-byte the same shapes as in 1.3.
 
+
+## Real-platform tests (1.5, 23 Dec 2026, GitHub Actions, commit 0f290fe)
+| System | Text engine | Install | Result |
+|---|---|---|---|
+| Windows Server 2025 | WPF / DirectWrite | install-windows.ps1: 346 of 346 files registered, 101 of 101 families listed | 346/346 fonts, 41174/41174 letter forms |
+| macOS | CoreText | install-macos.command: 346 of 346 files installed | 346/346 fonts, 41174/41174 letter forms |
+| Ubuntu Linux | HarfBuzz + FreeType | install-linux.sh | 346/346 fonts, 41174/41174 letter forms |
+| Chrome (device test page) | Skia + HarfBuzz | web fonts | 346/346 fonts |
+
+1.5 only renames families (1 Pamiri … 10 Bartang, then Tajikistan / Sarikol / Afghanistan names in turn). Letter shapes are unchanged from 1.4.
+Windows note (not a problem): its modern font list groups "Wanj Condensed", "Suchon Condensed" and "Zarafshat (Semi) Condensed" under their main family; the classic names still work in Word.
