@@ -35,3 +35,14 @@ Accent gap: every accent in the 76 new fonts keeps at least 2.25% of the font si
 Windows' modern font list also files Murgab Condensed and Bartang Condensed under
 "Murgab" / "Bartang" as a width; Word still lists them under their full names.
 
+## Real-platform tests (1.4, 23 Dec 2026, GitHub Actions)
+| System | Text engine | Install | Result |
+|---|---|---|---|
+| Windows Server 2025 | WPF / DirectWrite | install-windows.ps1: 346 of 346 files registered, 101 of 101 families listed | 346/346 fonts, 41174/41174 letter forms |
+| macOS | CoreText | install-macos.command: 346 of 346 files installed | 346/346 fonts, 41174/41174 letter forms |
+| Ubuntu Linux | HarfBuzz + FreeType | install-linux.sh | 346/346 fonts, 41174/41174 letter forms |
+| Chrome (device test page) | Skia + HarfBuzz | web fonts | 346/346 fonts |
+
+Kharagh (new): all 4 styles pass; every accent keeps at least 2% of the font size clear of its letter.
+Renamed families: only their names changed; the letters are byte-for-byte the same shapes as in 1.3.
+
