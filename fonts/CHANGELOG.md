@@ -9,6 +9,7 @@
 - Several names moved to other fonts (for example Wanj was Noto Serif and is now Roboto). The 18 least-used
   families keep a "Pomeri" name; Charis SIL is Pomeri Book again.
 - The installers remove every font installed under a name that is no longer in the package (90 old names).
+- New: Install/Uninstall-Windows.bat removes all Pomeri fonts of every version, also those installed by hand for all users.
 - Letters unchanged; 101 families / 346 fonts.
 
 ## 1.4 - 23 Dec 2026

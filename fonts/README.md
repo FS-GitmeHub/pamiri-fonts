@@ -90,6 +90,7 @@ Vollkorn Pomeri, Syne Pomeri …); see the full table below.
 
 - **Windows:** double-click `Install/Install-Windows.bat` (all 346 fonts, no administrator rights needed).
   Or select .ttf files in `Desktop` → right-click → *Install for all users*.
+- **Remove (Windows):** double-click `Install/Uninstall-Windows.bat`. It removes every Pomeri font of any version, under old or new names, including fonts installed by hand for all users (Windows asks for permission for those). Other fonts are not touched.
 - **macOS:** double-click `Install/install-macos.command`, or double-click a .ttf → *Install Font*.
 - **Linux:** run `bash Install/install-linux.sh`, or copy .ttf files to `~/.local/share/fonts/` and run `fc-cache -f`.
 - **Websites:** use the .woff2 files with `@font-face`, e.g.

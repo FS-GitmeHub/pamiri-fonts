@@ -40,6 +40,27 @@ jobs:
           "Installer: $($reg.Count) of $($files.Count) font files registered; Windows lists $fam of $((Get-ChildItem fonts\Desktop -Directory).Count) font families" | Tee-Object -FilePath results\install-check.txt
           powershell -Sta -ExecutionPolicy Bypass -File tests\windows\test-windows.ps1 -FontsDir fonts\Desktop -OutDir results -NoOpen
           if ($LASTEXITCODE -ne 0) { throw "test failed to run" }
+      - name: Windows uninstall check (all versions, user and all-users installs)
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: |
+          $sys = Join-Path $env:WINDIR "Fonts"; $usr = Join-Path $env:LOCALAPPDATA "Microsoft\Windows\Fonts"
+          $hklm = "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Fonts"; $hkcu = "HKCU:\Software\Microsoft\Windows NT\CurrentVersion\Fonts"
+          # an old-named copy, as an earlier version left it
+          Copy-Item fonts\Desktop\Pamiri\Pamiri-Regular.ttf (Join-Path $usr "PomeriSerif-Regular.ttf")
+          Set-ItemProperty -Path $hkcu -Name "Pomeri Serif Regular (TrueType)" -Value (Join-Path $usr "PomeriSerif-Regular.ttf")
+          # fonts installed "for all users", as right-click -> Install for all users does
+          foreach ($f in "Shughnan\Shughnan-Regular.ttf","Darwoz\Darwoz-Bold.ttf","Sariqol\Sariqol-Italic.ttf") { $n = Split-Path $f -Leaf; Copy-Item "fonts\Desktop\$f" (Join-Path $sys $n); Set-ItemProperty -Path $hklm -Name ($n + " (TrueType)") -Value $n }
+          $otherBefore = (Get-ChildItem $sys -File | Where-Object { $_.Extension -in ".ttf",".otf" -and $_.Name -notin "Shughnan-Regular.ttf","Darwoz-Bold.ttf","Sariqol-Italic.ttf" }).Count
+          $usrBefore = (Get-ChildItem $usr -Filter *.ttf).Count
+          powershell -ExecutionPolicy Bypass -File fonts\Install\uninstall-windows.ps1
+          $code = $LASTEXITCODE
+          $usrAfter = (Get-ChildItem $usr -Filter *.ttf -ErrorAction SilentlyContinue).Count
+          $sysLeft = @("Shughnan-Regular.ttf","Darwoz-Bold.ttf","Sariqol-Italic.ttf" | Where-Object { Test-Path (Join-Path $sys $_) }).Count
+          $otherAfter = (Get-ChildItem $sys -File | Where-Object { $_.Extension -in ".ttf",".otf" -and $_.Name -notin "Shughnan-Regular.ttf","Darwoz-Bold.ttf","Sariqol-Italic.ttf" }).Count
+          $regLeft = @((Get-ItemProperty $hkcu).PSObject.Properties | Where-Object { $_.Name -like "*(TrueType)" -and "$($_.Value)" -like "$usr*" }).Count + @((Get-ItemProperty $hklm).PSObject.Properties | Where-Object { $_.Name -in "Shughnan-Regular.ttf (TrueType)","Darwoz-Bold.ttf (TrueType)","Sariqol-Italic.ttf (TrueType)" }).Count
+          "Uninstaller: exit $code; personal fonts $usrBefore -> $usrAfter; all-users Pomeri fonts left $sysLeft of 3; registry entries left $regLeft; other Windows fonts $otherBefore -> $otherAfter" | Tee-Object -FilePath results\uninstall-check.txt
+          if ($usrAfter -ne 0 -or $sysLeft -ne 0 -or $regLeft -ne 0 -or $otherAfter -ne $otherBefore) { throw "uninstall check failed" }
       - name: macOS (install script + CoreText)
         if: runner.os == 'macOS'
         run: |
