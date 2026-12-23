@@ -1,6 +1,6 @@
-# Pomeri Fonts 1.2.1
+# Pomeri Fonts 1.3
 
-80 font families, 266 font files, each extended with the complete New Pamiri alphabet: the 43
+100 font families, 342 font files, each extended with the complete New Pamiri alphabet: the 43
 letters of the Shughni–Rushani–Sarikoli group and every extra letter of the other Pamiri languages
 (Ṭ Ḍ Č̣ J̣ Ṣ Ẓ Ḷ Ṛ Ķ Ģ Ń and the Yazghulami ring letters K̊ G̊ Q̊ X̊ X̌̊ Ǧ̊), capital and small.
 
@@ -12,12 +12,17 @@ New Pamiri alphabet by Faromuz Saidoshurov.
   Pomeri Metric Sans = Arial, Pomeri Metric Serif = Times New Roman, Pomeri Metric Mono = Courier New,
   Pomeri Office Sans = Calibri, Pomeri Office Serif = Cambria.
 - **Everyday text:** Pomeri Sans, Pomeri Serif, Pomeri Book (Charis SIL with f̌ fixed).
+- **Popular fonts under new names** (their licences don't allow the original name on a changed font):
+  Lato = Pomeri Warm Sans, Raleway = Pomeri Elegant Sans, Merriweather = Pomeri Screen Serif,
+  Lora = Pomeri Story Serif, Playfair Display = Pomeri Display Serif, PT Sans / PT Serif = Pomeri Civic Sans / Serif,
+  Source Sans 3 / Source Serif 4 = Pomeri Plain Sans / Serif, Roboto Condensed = Pomeri Grotesk Condensed,
+  Fira Code = Pomeri Code, JetBrains Mono = Pomeri Dev Mono (full list in the table below).
 - **Everything else:** 72 more families — sans, serif, display, handwriting and monospaced
   (see the table and Pomeri Fonts Specimen.pdf).
 
 ## Install
 
-- **Windows:** double-click `Install/Install-Windows.bat` (all 266 fonts, no administrator rights needed).
+- **Windows:** double-click `Install/Install-Windows.bat` (all 342 fonts, no administrator rights needed).
   Or select .ttf files in `Desktop` → right-click → *Install for all users*.
 - **macOS:** double-click `Install/install-macos.command`, or double-click a .ttf → *Install Font*.
 - **Linux:** run `bash Install/install-linux.sh`, or copy .ttf files to `~/.local/share/fonts/` and run `fc-cache -f`.
@@ -50,7 +55,7 @@ renamed (Pomeri Sans, Pomeri Grotesk, Pomeri Book…) or are not included.
 
 ## Test results
 
-**265 of 266 files pass every check** (all 119 Pamiri letter forms, V-shaped carons, accents
+**341 of 342 files pass every check** (all 119 Pamiri letter forms, V-shaped carons, accents
 clear of letters, browser sanitiser for TTF and WOFF2, originals untouched). See QA-NOTES.md for the
 one reviewed exception. *Cut-off warning:* in old Windows programs that draw with GDI, the tops/bottoms
 of these tall letters may be clipped; line spacing was deliberately not changed. Modern apps are not affected.
@@ -112,14 +117,34 @@ of these tall letters may be clipped; line spacing was deliberately not changed.
 | Patrick Hand Pomeri | Patrick Hand | handwriting | 1 | 1/1 | Ƶ ƶ Ȥ ȥ | j̣ |
 | Plus Jakarta Sans Pomeri | Plus Jakarta Sans | sans | 4 | 4/4 | Ƶ ƶ Ȥ ȥ | — |
 | Pomeri Book | Charis SIL | book serif (Charis SIL with f̌ fixed) | 4 | 4/4 | — | — |
+| Pomeri Civic Sans | PT Sans | sans (from PT Sans) | 4 | 4/4 | Ŧ ŧ Ƶ ƶ Ȥ ȥ | X̌̊ j̣ Ǧ̊ |
+| Pomeri Civic Serif | PT Serif | serif (from PT Serif) | 4 | 4/4 | Ŧ ŧ Ƶ ƶ Ȥ ȥ | J̣ X̌̊ j̣ Ǧ̊ ǧ̊ ȥ |
+| Pomeri Code | Fira Code | monospaced for code (from Fira Code) | 2 | 2/2 | Ƶ ƶ Ȥ ȥ | — |
+| Pomeri Dev Mono | JetBrains Mono | monospaced (from JetBrains Mono) | 4 | 4/4 | Ƶ ƶ Ȥ ȥ | — |
+| Pomeri Display Serif | Playfair Display | display serif (from Playfair Display) | 4 | 4/4 | Ƶ ƶ Ȥ ȥ | — |
+| Pomeri Elegant Sans | Raleway | elegant sans (from Raleway) | 4 | 4/4 | Ƶ ƶ Ȥ ȥ | — |
+| Pomeri Gothic | Libre Franklin | gothic sans (from Libre Franklin) | 4 | 4/4 | Ƶ ƶ Ȥ ȥ | — |
 | Pomeri Grotesk | Roboto | Android/web sans | 4 | 4/4 | Ƶ ƶ Ȥ ȥ | X̌̊ f̌ j̣ k̊ x̌̊ Ģ Ǧ̊ ǧ̊ |
+| Pomeri Grotesk Condensed | Roboto Condensed | condensed sans (from Roboto Condensed) | 4 | 4/4 | Ƶ ƶ Ȥ ȥ | X̌̊ f̌ j̣ k̊ x̌̊ Ģ Ǧ̊ ǧ̊ |
 | Pomeri Grotesk Mono | Roboto Mono | code | 4 | 4/4 | Ƶ ƶ Ȥ ȥ | X̌̊ j̣ Ǧ̊ |
+| Pomeri Highway Sans | Overpass | signage sans (from Overpass) | 4 | 4/4 | Ƶ ƶ Ȥ ȥ | — |
 | Pomeri Humanist | Open Sans | web/UI sans | 4 | 4/4 | Ƶ ƶ Ȥ ȥ | — |
 | Pomeri Interface | Inter | screen UI sans | 4 | 4/4 | — | — |
+| Pomeri Interface Tight | Inter Tight | tight sans (from Inter Tight) | 4 | 4/4 | — | — |
+| Pomeri Modern Serif | Roboto Serif | serif (from Roboto Serif) | 4 | 4/4 | Ƶ ƶ Ȥ ȥ | — |
+| Pomeri Novel Serif | Literata | book serif (from Literata) | 4 | 4/4 | Ƶ ƶ Ȥ ȥ | — |
+| Pomeri Plain Sans | Source Sans 3 | sans (from Source Sans 3) | 4 | 4/4 | Ƶ ƶ Ȥ ȥ | — |
+| Pomeri Plain Serif | Source Serif 4 | serif (from Source Serif 4) | 4 | 4/4 | Ŧ ŧ Ƶ ƶ Ȥ ȥ | — |
+| Pomeri Reading Serif | Spectral | reading serif (from Spectral) | 4 | 4/4 | Ƶ ƶ Ȥ ȥ | — |
 | Pomeri Sans | Noto Sans | general-purpose sans | 4 | 4/4 | — | — |
 | Pomeri Sans Mono | Noto Sans Mono | monospaced | 2 | 2/2 | — | — |
+| Pomeri Screen Serif | Merriweather | serif for screens (from Merriweather) | 4 | 4/4 | Ȥ ȥ | — |
 | Pomeri Serif | Noto Serif | general-purpose serif | 4 | 3/4 | — | — |
+| Pomeri Story Serif | Lora | book serif (from Lora) | 4 | 4/4 | Ƶ ƶ Ȥ ȥ | — |
 | Pomeri Text Sans | Fira Sans | humanist sans | 4 | 4/4 | — | — |
+| Pomeri Text Sans Condensed | Fira Sans Condensed | condensed sans (from Fira Sans Condensed) | 4 | 4/4 | — | — |
+| Pomeri Voice Sans | Golos Text | sans (from Golos Text) | 2 | 2/2 | Ŧ ŧ Ƶ ƶ Ȥ ȥ | — |
+| Pomeri Warm Sans | Lato | humanist sans (from Lato) | 4 | 4/4 | — | — |
 | Public Sans Pomeri | Public Sans | sans | 4 | 4/4 | Ƶ ƶ Ȥ ȥ | — |
 | Red Hat Display Pomeri | Red Hat Display | sans | 4 | 4/4 | Ƶ ƶ Ȥ ȥ | — |
 | Red Hat Text Pomeri | Red Hat Text | sans | 4 | 4/4 | Ƶ ƶ Ȥ ȥ | — |
@@ -140,6 +165,8 @@ of these tall letters may be clipped; line spacing was deliberately not changed.
 
 ## Not included in this release
 
-- **Trademark notice in the original (can be added under new names you choose):** Google Sans, Roboto Condensed, Archivo, JetBrains Mono, Bebas Neue, Saira, Black Ops One, Google Sans Flex, Karla, Fjalla One, Inter Tight, Roboto Flex, Libre Franklin, Newsreader, Dosis, Cabin, Bungee, Overpass, Crimson Text, Slabo 27px, Faustina, Questrial, Archivo Narrow, Asap, Zilla Slab, Spectral, League Spartan, Google Sans Code, Literata, Playfair, Roboto Serif, Fira Code, Andada Pro, Golos Text, Alata, Fira Sans Condensed, Chivo
-- **Reserved Font Name (licence forbids the original name on a modified font):** Lato, Lora, Merriweather, PT Sans, Source Sans 3, Source Serif 4, Raleway, Playfair Display, Libre Baskerville
+- **No Cyrillic in the original (Tajik and Russian would fall back to another font):** Poppins, Kanit, Archivo, Bebas Neue, Quicksand, Karla, Josefin Sans; also the look-alikes Gelasio (Georgia), Selawik (Segoe UI) and Domitian (Palatino)
+
+- **Trademark notice in the original (can be added under new names you choose):** Google Sans, Archivo, Bebas Neue, Saira, Black Ops One, Google Sans Flex, Karla, Fjalla One, Roboto Flex, Newsreader, Dosis, Cabin, Bungee, Crimson Text, Slabo 27px, Faustina, Questrial, Archivo Narrow, Asap, Zilla Slab, League Spartan, Google Sans Code, Playfair, Andada Pro, Alata, Chivo
+- **Reserved Font Name (licence forbids the original name on a modified font):** Libre Baskerville
 - **Not yet processed:** about 1045 less-used Google Fonts families that pass the first licence checks (trademark check pending); they can be run through the same pipeline on request

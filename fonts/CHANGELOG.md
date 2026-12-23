@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.3 - 23 Dec 2026
+- 100 families / 342 fonts (was 80 / 266). Added 20 of the most-used Google Fonts families that cover
+  Cyrillic, under new names because their licences or trademark notices don't allow the original name
+  on a changed font: Pomeri Warm Sans (Lato), Pomeri Grotesk Condensed (Roboto Condensed), Pomeri Display
+  Serif (Playfair Display), Pomeri Elegant Sans (Raleway), Pomeri Screen Serif (Merriweather), Pomeri Story
+  Serif (Lora), Pomeri Dev Mono (JetBrains Mono), Pomeri Civic Sans and Serif (PT Sans, PT Serif), Pomeri
+  Plain Sans and Serif (Source Sans 3, Source Serif 4), Pomeri Interface Tight (Inter Tight), Pomeri Gothic
+  (Libre Franklin), Pomeri Highway Sans (Overpass), Pomeri Reading Serif (Spectral), Pomeri Novel Serif
+  (Literata), Pomeri Modern Serif (Roboto Serif), Pomeri Voice Sans (Golos Text), Pomeri Text Sans Condensed
+  (Fira Sans Condensed), Pomeri Code (Fira Code). All 76 new files pass every check; every accent keeps at
+  least 2% of the font size clear of its letter.
+- Old Mac name records that still showed the original names were removed (new fonts, and Montserrat
+  Alternates Pomeri Bold Italic, Barlow Semi Condensed Pomeri Bold Italic, Patrick Hand Pomeri).
+- Latin-only families were left out (Tajik and Russian would fall back to another font): Poppins, Kanit,
+  Archivo, Bebas Neue, Quicksand, Karla, Josefin Sans, and the look-alikes of Georgia, Segoe UI and Palatino.
+
 ## 1.2.1 - 18 Dec 2026
 - Tested on real Windows (Windows Server 2025, WPF/DirectWrite) and macOS (CoreText) on GitHub,
   plus Linux (HarfBuzz/FreeType).

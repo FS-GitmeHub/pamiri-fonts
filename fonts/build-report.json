@@ -8220,5 +8220,2281 @@
     "caron_flags": []
    }
   }
+ },
+ "Pomeri Warm Sans": {
+  "source": "Lato",
+  "role": "humanist sans (from Lato)",
+  "files": {
+   "Bold": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      2233,
+      599
+     ],
+     "to": [
+      2243,
+      716
+     ]
+    },
+    "glyphs_added": 22,
+    "kerning_inherited": 40
+   },
+   "BoldItalic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      2233,
+      599
+     ],
+     "to": [
+      2243,
+      716
+     ]
+    },
+    "glyphs_added": 22,
+    "kerning_inherited": 40
+   },
+   "Italic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      2233,
+      599
+     ],
+     "to": [
+      2233,
+      671
+     ]
+    },
+    "glyphs_added": 22,
+    "kerning_inherited": 40
+   },
+   "Regular": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      2233,
+      599
+     ],
+     "to": [
+      2233,
+      671
+     ]
+    },
+    "glyphs_added": 22,
+    "kerning_inherited": 40
+   }
+  }
+ },
+ "Pomeri Display Serif": {
+  "source": "Playfair Display",
+  "role": "display serif (from Playfair Display)",
+  "files": {
+   "Bold": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1159,
+      251
+     ],
+     "to": [
+      1195,
+      368
+     ]
+    },
+    "glyphs_added": 40,
+    "kerning_inherited": 67
+   },
+   "BoldItalic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1159,
+      251
+     ],
+     "to": [
+      1180,
+      375
+     ]
+    },
+    "glyphs_added": 40,
+    "kerning_inherited": 48
+   },
+   "Italic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1159,
+      251
+     ],
+     "to": [
+      1159,
+      369
+     ]
+    },
+    "glyphs_added": 40,
+    "kerning_inherited": 48
+   },
+   "Regular": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1159,
+      251
+     ],
+     "to": [
+      1171,
+      362
+     ]
+    },
+    "glyphs_added": 40,
+    "kerning_inherited": 67
+   }
+  }
+ },
+ "Pomeri Screen Serif": {
+  "source": "Merriweather",
+  "role": "serif for screens (from Merriweather)",
+  "files": {
+   "Bold": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      2476,
+      988
+     ],
+     "to": [
+      2586,
+      993
+     ]
+    },
+    "glyphs_added": 22,
+    "kerning_inherited": 22
+   },
+   "BoldItalic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      2476,
+      988
+     ],
+     "to": [
+      2637,
+      988
+     ]
+    },
+    "glyphs_added": 22,
+    "kerning_inherited": 22
+   },
+   "Italic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      2476,
+      988
+     ],
+     "to": [
+      2602,
+      988
+     ]
+    },
+    "glyphs_added": 22,
+    "kerning_inherited": 22
+   },
+   "Regular": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      2476,
+      988
+     ],
+     "to": [
+      2538,
+      988
+     ]
+    },
+    "glyphs_added": 22,
+    "kerning_inherited": 22
+   }
+  }
+ },
+ "Pomeri Dev Mono": {
+  "source": "JetBrains Mono",
+  "role": "monospaced (from JetBrains Mono)",
+  "files": {
+   "Bold": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1020,
+      300
+     ],
+     "to": [
+      1252,
+      405
+     ]
+    },
+    "glyphs_added": 40,
+    "kerning_inherited": 0
+   },
+   "BoldItalic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1020,
+      300
+     ],
+     "to": [
+      1252,
+      405
+     ]
+    },
+    "glyphs_added": 40,
+    "kerning_inherited": 0
+   },
+   "Italic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1020,
+      300
+     ],
+     "to": [
+      1236,
+      393
+     ]
+    },
+    "glyphs_added": 40,
+    "kerning_inherited": 0
+   },
+   "Regular": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1020,
+      300
+     ],
+     "to": [
+      1236,
+      393
+     ]
+    },
+    "glyphs_added": 40,
+    "kerning_inherited": 0
+   }
+  }
+ },
+ "Pomeri Plain Sans": {
+  "source": "Source Sans 3",
+  "role": "sans (from Source Sans 3)",
+  "files": {
+   "Bold": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      934,
+      288
+     ],
+     "to": [
+      1094,
+      393
+     ]
+    },
+    "glyphs_added": 28,
+    "kerning_inherited": 33
+   },
+   "BoldItalic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      934,
+      288
+     ],
+     "to": [
+      1099,
+      405
+     ]
+    },
+    "glyphs_added": 28,
+    "kerning_inherited": 23
+   },
+   "Italic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      934,
+      288
+     ],
+     "to": [
+      1077,
+      402
+     ]
+    },
+    "glyphs_added": 28,
+    "kerning_inherited": 23
+   },
+   "Regular": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      934,
+      288
+     ],
+     "to": [
+      1075,
+      391
+     ]
+    },
+    "glyphs_added": 28,
+    "kerning_inherited": 33
+   }
+  }
+ },
+ "Pomeri Interface Tight": {
+  "source": "Inter Tight",
+  "role": "tight sans (from Inter Tight)",
+  "files": {
+   "Bold": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      2263,
+      654
+     ],
+     "to": [
+      2396,
+      836
+     ]
+    },
+    "glyphs_added": 22,
+    "kerning_inherited": 37
+   },
+   "BoldItalic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      2263,
+      654
+     ],
+     "to": [
+      2396,
+      835
+     ]
+    },
+    "glyphs_added": 22,
+    "kerning_inherited": 37
+   },
+   "Italic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      2263,
+      654
+     ],
+     "to": [
+      2410,
+      785
+     ]
+    },
+    "glyphs_added": 22,
+    "kerning_inherited": 37
+   },
+   "Regular": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      2263,
+      654
+     ],
+     "to": [
+      2410,
+      786
+     ]
+    },
+    "glyphs_added": 22,
+    "kerning_inherited": 37
+   }
+  }
+ },
+ "Pomeri Plain Serif": {
+  "source": "Source Serif 4",
+  "role": "serif (from Source Serif 4)",
+  "files": {
+   "Bold": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review",
+     "Ŧ U+0166 synthesised (bar) - design review",
+     "ŧ U+0167 synthesised (bar) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1009,
+      324
+     ],
+     "to": [
+      1140,
+      445
+     ]
+    },
+    "glyphs_added": 32,
+    "kerning_inherited": 36
+   },
+   "BoldItalic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review",
+     "Ŧ U+0166 synthesised (bar) - design review",
+     "ŧ U+0167 synthesised (bar) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1009,
+      324
+     ],
+     "to": [
+      1148,
+      442
+     ]
+    },
+    "glyphs_added": 32,
+    "kerning_inherited": 37
+   },
+   "Italic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review",
+     "Ŧ U+0166 synthesised (bar) - design review",
+     "ŧ U+0167 synthesised (bar) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1009,
+      324
+     ],
+     "to": [
+      1131,
+      430
+     ]
+    },
+    "glyphs_added": 32,
+    "kerning_inherited": 37
+   },
+   "Regular": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review",
+     "Ŧ U+0166 synthesised (bar) - design review",
+     "ŧ U+0167 synthesised (bar) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1009,
+      324
+     ],
+     "to": [
+      1108,
+      443
+     ]
+    },
+    "glyphs_added": 32,
+    "kerning_inherited": 36
+   }
+  }
+ },
+ "Pomeri Reading Serif": {
+  "source": "Spectral",
+  "role": "reading serif (from Spectral)",
+  "files": {
+   "Bold": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1059,
+      463
+     ],
+     "to": [
+      1090,
+      463
+     ]
+    },
+    "glyphs_added": 28,
+    "kerning_inherited": 51
+   },
+   "BoldItalic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1059,
+      463
+     ],
+     "to": [
+      1090,
+      463
+     ]
+    },
+    "glyphs_added": 28,
+    "kerning_inherited": 47
+   },
+   "Italic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1059,
+      463
+     ],
+     "to": [
+      1087,
+      463
+     ]
+    },
+    "glyphs_added": 28,
+    "kerning_inherited": 46
+   },
+   "Regular": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1059,
+      463
+     ],
+     "to": [
+      1086,
+      463
+     ]
+    },
+    "glyphs_added": 28,
+    "kerning_inherited": 46
+   }
+  }
+ },
+ "Pomeri Modern Serif": {
+  "source": "Roboto Serif",
+  "role": "serif (from Roboto Serif)",
+  "files": {
+   "Bold": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1048,
+      251
+     ],
+     "to": [
+      1135,
+      467
+     ]
+    },
+    "glyphs_added": 28,
+    "kerning_inherited": 47
+   },
+   "BoldItalic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1048,
+      251
+     ],
+     "to": [
+      1135,
+      485
+     ]
+    },
+    "glyphs_added": 28,
+    "kerning_inherited": 47
+   },
+   "Italic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1048,
+      251
+     ],
+     "to": [
+      1119,
+      447
+     ]
+    },
+    "glyphs_added": 28,
+    "kerning_inherited": 47
+   },
+   "Regular": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1048,
+      251
+     ],
+     "to": [
+      1120,
+      447
+     ]
+    },
+    "glyphs_added": 28,
+    "kerning_inherited": 47
+   }
+  }
+ },
+ "Pomeri Text Sans Condensed": {
+  "source": "Fira Sans Condensed",
+  "role": "condensed sans (from Fira Sans Condensed)",
+  "files": {
+   "Bold": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      935,
+      265
+     ],
+     "to": [
+      1263,
+      447
+     ]
+    },
+    "glyphs_added": 20,
+    "kerning_inherited": 24
+   },
+   "BoldItalic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      935,
+      265
+     ],
+     "to": [
+      1259,
+      444
+     ]
+    },
+    "glyphs_added": 21,
+    "kerning_inherited": 26
+   },
+   "Italic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      935,
+      265
+     ],
+     "to": [
+      1174,
+      397
+     ]
+    },
+    "glyphs_added": 21,
+    "kerning_inherited": 26
+   },
+   "Regular": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      935,
+      265
+     ],
+     "to": [
+      1177,
+      396
+     ]
+    },
+    "glyphs_added": 20,
+    "kerning_inherited": 24
+   }
+  }
+ },
+ "Pomeri Grotesk Condensed": {
+  "source": "Roboto Condensed",
+  "role": "condensed sans (from Roboto Condensed)",
+  "files": {
+   "Bold": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [
+     "f̌",
+     "Ģ",
+     "j̣",
+     "k̊",
+     "X̌̊",
+     "x̌̊",
+     "Ǧ̊",
+     "ǧ̊"
+    ],
+    "synthesised": [
+     "U+030C combining mark from caron",
+     "U+030A combining mark from ring",
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "U+0327 combining mark from cedilla",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": false,
+     "reason": "no USE_TYPO_METRICS: line spacing would change",
+     "need_top": 2268,
+     "win": 1946
+    },
+    "glyphs_added": 47,
+    "kerning_inherited": 39
+   },
+   "BoldItalic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [
+     "f̌",
+     "Ģ",
+     "j̣",
+     "k̊",
+     "X̌̊",
+     "x̌̊",
+     "Ǧ̊",
+     "ǧ̊"
+    ],
+    "synthesised": [
+     "U+030C combining mark from caron",
+     "U+030A combining mark from ring",
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "U+0327 combining mark from cedilla",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": false,
+     "reason": "no USE_TYPO_METRICS: line spacing would change",
+     "need_top": 2272,
+     "win": 1946
+    },
+    "glyphs_added": 47,
+    "kerning_inherited": 39
+   },
+   "Italic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [
+     "f̌",
+     "Ģ",
+     "j̣",
+     "k̊",
+     "X̌̊",
+     "x̌̊",
+     "Ǧ̊",
+     "ǧ̊"
+    ],
+    "synthesised": [
+     "U+030C combining mark from caron",
+     "U+030A combining mark from ring",
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "U+0327 combining mark from cedilla",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": false,
+     "reason": "no USE_TYPO_METRICS: line spacing would change",
+     "need_top": 2286,
+     "win": 1946
+    },
+    "glyphs_added": 47,
+    "kerning_inherited": 39
+   },
+   "Regular": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [
+     "f̌",
+     "Ģ",
+     "j̣",
+     "k̊",
+     "X̌̊",
+     "x̌̊",
+     "Ǧ̊",
+     "ǧ̊"
+    ],
+    "synthesised": [
+     "U+030C combining mark from caron",
+     "U+030A combining mark from ring",
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "U+0327 combining mark from cedilla",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": false,
+     "reason": "no USE_TYPO_METRICS: line spacing would change",
+     "need_top": 2283,
+     "win": 1946
+    },
+    "glyphs_added": 47,
+    "kerning_inherited": 39
+   }
+  }
+ },
+ "Pomeri Elegant Sans": {
+  "source": "Raleway",
+  "role": "elegant sans (from Raleway)",
+  "files": {
+   "Bold": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1154,
+      234
+     ],
+     "to": [
+      1154,
+      395
+     ]
+    },
+    "glyphs_added": 30,
+    "kerning_inherited": 45
+   },
+   "BoldItalic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "U+0327 mapped to the font's own uni0327",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1154,
+      234
+     ],
+     "to": [
+      1154,
+      392
+     ]
+    },
+    "glyphs_added": 30,
+    "kerning_inherited": 45
+   },
+   "Italic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "U+0327 mapped to the font's own uni0327",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1154,
+      234
+     ],
+     "to": [
+      1154,
+      347
+     ]
+    },
+    "glyphs_added": 30,
+    "kerning_inherited": 45
+   },
+   "Regular": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1154,
+      234
+     ],
+     "to": [
+      1154,
+      350
+     ]
+    },
+    "glyphs_added": 30,
+    "kerning_inherited": 45
+   }
+  }
+ },
+ "Pomeri Story Serif": {
+  "source": "Lora",
+  "role": "book serif (from Lora)",
+  "files": {
+   "Bold": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1206,
+      294
+     ],
+     "to": [
+      1282,
+      467
+     ]
+    },
+    "glyphs_added": 40,
+    "kerning_inherited": 68
+   },
+   "BoldItalic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1206,
+      294
+     ],
+     "to": [
+      1281,
+      473
+     ]
+    },
+    "glyphs_added": 40,
+    "kerning_inherited": 67
+   },
+   "Italic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1206,
+      294
+     ],
+     "to": [
+      1228,
+      457
+     ]
+    },
+    "glyphs_added": 40,
+    "kerning_inherited": 67
+   },
+   "Regular": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1206,
+      294
+     ],
+     "to": [
+      1242,
+      439
+     ]
+    },
+    "glyphs_added": 40,
+    "kerning_inherited": 68
+   }
+  }
+ },
+ "Pomeri Civic Sans": {
+  "source": "PT Sans",
+  "role": "sans (from PT Sans)",
+  "files": {
+   "Bold": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [
+     "j̣",
+     "X̌̊",
+     "Ǧ̊"
+    ],
+    "synthesised": [
+     "U+030C combining mark from caron",
+     "U+030A combining mark from ring",
+     "U+0323 combining mark from dotaccent",
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "U+0327 combining mark from cedilla",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review",
+     "Ŧ U+0166 synthesised (bar) - design review",
+     "ŧ U+0167 synthesised (bar) - design review"
+    ],
+    "win_metrics": {
+     "raised": false,
+     "reason": "no USE_TYPO_METRICS: line spacing would change",
+     "need_top": 1115,
+     "win": 1018
+    },
+    "glyphs_added": 52,
+    "kerning_inherited": 48
+   },
+   "BoldItalic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [
+     "j̣",
+     "X̌̊",
+     "Ǧ̊"
+    ],
+    "synthesised": [
+     "U+030C combining mark from caron",
+     "U+030A combining mark from ring",
+     "U+0323 combining mark from dotaccent",
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "U+0327 combining mark from cedilla",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review",
+     "Ŧ U+0166 synthesised (bar) - design review",
+     "ŧ U+0167 synthesised (bar) - design review"
+    ],
+    "win_metrics": {
+     "raised": false,
+     "reason": "no USE_TYPO_METRICS: line spacing would change",
+     "need_top": 1115,
+     "win": 1018
+    },
+    "glyphs_added": 52,
+    "kerning_inherited": 30
+   },
+   "Italic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [
+     "j̣",
+     "X̌̊",
+     "Ǧ̊"
+    ],
+    "synthesised": [
+     "U+030C combining mark from caron",
+     "U+030A combining mark from ring",
+     "U+0323 combining mark from dotaccent",
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "U+0327 combining mark from cedilla",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review",
+     "Ŧ U+0166 synthesised (bar) - design review",
+     "ŧ U+0167 synthesised (bar) - design review"
+    ],
+    "win_metrics": {
+     "raised": false,
+     "reason": "no USE_TYPO_METRICS: line spacing would change",
+     "need_top": 1114,
+     "win": 1018
+    },
+    "glyphs_added": 52,
+    "kerning_inherited": 41
+   },
+   "Regular": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [
+     "j̣",
+     "X̌̊",
+     "Ǧ̊"
+    ],
+    "synthesised": [
+     "U+030C combining mark from caron",
+     "U+030A combining mark from ring",
+     "U+0323 combining mark from dotaccent",
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "U+0327 combining mark from cedilla",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review",
+     "Ŧ U+0166 synthesised (bar) - design review",
+     "ŧ U+0167 synthesised (bar) - design review"
+    ],
+    "win_metrics": {
+     "raised": false,
+     "reason": "no USE_TYPO_METRICS: line spacing would change",
+     "need_top": 1114,
+     "win": 1018
+    },
+    "glyphs_added": 52,
+    "kerning_inherited": 44
+   }
+  }
+ },
+ "Pomeri Civic Serif": {
+  "source": "PT Serif",
+  "role": "serif (from PT Serif)",
+  "files": {
+   "Bold": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [
+     "J̣",
+     "j̣",
+     "X̌̊",
+     "Ǧ̊",
+     "ǧ̊"
+    ],
+    "synthesised": [
+     "U+030C combining mark from caron",
+     "U+030A combining mark from ring",
+     "U+0323 combining mark from dotaccent",
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "U+0327 combining mark from cedilla",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review",
+     "Ŧ U+0166 synthesised (bar) - design review",
+     "ŧ U+0167 synthesised (bar) - design review"
+    ],
+    "win_metrics": {
+     "raised": false,
+     "reason": "no USE_TYPO_METRICS: line spacing would change",
+     "need_top": 1159,
+     "win": 1039
+    },
+    "glyphs_added": 52,
+    "kerning_inherited": 33
+   },
+   "BoldItalic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [
+     "ȥ",
+     "J̣",
+     "j̣",
+     "X̌̊",
+     "Ǧ̊",
+     "ǧ̊"
+    ],
+    "synthesised": [
+     "U+030C combining mark from caron",
+     "U+030A combining mark from ring",
+     "U+0323 combining mark from dotaccent",
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "U+0327 combining mark from cedilla",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review",
+     "Ŧ U+0166 synthesised (bar) - design review",
+     "ŧ U+0167 synthesised (bar) - design review"
+    ],
+    "win_metrics": {
+     "raised": false,
+     "reason": "no USE_TYPO_METRICS: line spacing would change",
+     "need_top": 1159,
+     "win": 1039
+    },
+    "glyphs_added": 52,
+    "kerning_inherited": 40
+   },
+   "Italic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [
+     "ȥ",
+     "J̣",
+     "j̣",
+     "X̌̊",
+     "Ǧ̊",
+     "ǧ̊"
+    ],
+    "synthesised": [
+     "U+030C combining mark from caron",
+     "U+030A combining mark from ring",
+     "U+0323 combining mark from dotaccent",
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "U+0327 combining mark from cedilla",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review",
+     "Ŧ U+0166 synthesised (bar) - design review",
+     "ŧ U+0167 synthesised (bar) - design review"
+    ],
+    "win_metrics": {
+     "raised": false,
+     "reason": "no USE_TYPO_METRICS: line spacing would change",
+     "need_top": 1149,
+     "win": 1039
+    },
+    "glyphs_added": 52,
+    "kerning_inherited": 40
+   },
+   "Regular": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [
+     "J̣",
+     "j̣",
+     "X̌̊",
+     "Ǧ̊",
+     "ǧ̊"
+    ],
+    "synthesised": [
+     "U+030C combining mark from caron",
+     "U+030A combining mark from ring",
+     "U+0323 combining mark from dotaccent",
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "U+0327 combining mark from cedilla",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review",
+     "Ŧ U+0166 synthesised (bar) - design review",
+     "ŧ U+0167 synthesised (bar) - design review"
+    ],
+    "win_metrics": {
+     "raised": false,
+     "reason": "no USE_TYPO_METRICS: line spacing would change",
+     "need_top": 1149,
+     "win": 1039
+    },
+    "glyphs_added": 52,
+    "kerning_inherited": 33
+   }
+  }
+ },
+ "Pomeri Gothic": {
+  "source": "Libre Franklin",
+  "role": "gothic sans (from Libre Franklin)",
+  "files": {
+   "Bold": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1177,
+      246
+     ],
+     "to": [
+      1181,
+      335
+     ]
+    },
+    "glyphs_added": 30,
+    "kerning_inherited": 24
+   },
+   "BoldItalic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1177,
+      246
+     ],
+     "to": [
+      1181,
+      335
+     ]
+    },
+    "glyphs_added": 30,
+    "kerning_inherited": 24
+   },
+   "Italic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1177,
+      246
+     ],
+     "to": [
+      1177,
+      335
+     ]
+    },
+    "glyphs_added": 30,
+    "kerning_inherited": 24
+   },
+   "Regular": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1177,
+      246
+     ],
+     "to": [
+      1177,
+      335
+     ]
+    },
+    "glyphs_added": 30,
+    "kerning_inherited": 24
+   }
+  }
+ },
+ "Pomeri Highway Sans": {
+  "source": "Overpass",
+  "role": "signage sans (from Overpass)",
+  "files": {
+   "Bold": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      2316,
+      756
+     ],
+     "to": [
+      2393,
+      855
+     ]
+    },
+    "glyphs_added": 29,
+    "kerning_inherited": 44
+   },
+   "BoldItalic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      2316,
+      756
+     ],
+     "to": [
+      2391,
+      865
+     ]
+    },
+    "glyphs_added": 29,
+    "kerning_inherited": 46
+   },
+   "Italic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      2316,
+      756
+     ],
+     "to": [
+      2358,
+      828
+     ]
+    },
+    "glyphs_added": 29,
+    "kerning_inherited": 46
+   },
+   "Regular": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      2316,
+      756
+     ],
+     "to": [
+      2360,
+      824
+     ]
+    },
+    "glyphs_added": 29,
+    "kerning_inherited": 44
+   }
+  }
+ },
+ "Pomeri Novel Serif": {
+  "source": "Literata",
+  "role": "book serif (from Literata)",
+  "files": {
+   "Bold": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1177,
+      308
+     ],
+     "to": [
+      1195,
+      461
+     ]
+    },
+    "glyphs_added": 28,
+    "kerning_inherited": 41
+   },
+   "BoldItalic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1177,
+      308
+     ],
+     "to": [
+      1196,
+      465
+     ]
+    },
+    "glyphs_added": 28,
+    "kerning_inherited": 40
+   },
+   "Italic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1177,
+      308
+     ],
+     "to": [
+      1177,
+      436
+     ]
+    },
+    "glyphs_added": 28,
+    "kerning_inherited": 40
+   },
+   "Regular": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      1177,
+      308
+     ],
+     "to": [
+      1177,
+      436
+     ]
+    },
+    "glyphs_added": 28,
+    "kerning_inherited": 41
+   }
+  }
+ },
+ "Pomeri Voice Sans": {
+  "source": "Golos Text",
+  "role": "sans (from Golos Text)",
+  "files": {
+   "Bold": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "U+0323 combining mark from dotaccent",
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review",
+     "Ŧ U+0166 synthesised (bar) - design review",
+     "ŧ U+0167 synthesised (bar) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      980,
+      230
+     ],
+     "to": [
+      1191,
+      433
+     ]
+    },
+    "glyphs_added": 47,
+    "kerning_inherited": 63
+   },
+   "Regular": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "U+0323 combining mark from dotaccent",
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review",
+     "Ŧ U+0166 synthesised (bar) - design review",
+     "ŧ U+0167 synthesised (bar) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      980,
+      230
+     ],
+     "to": [
+      1178,
+      390
+     ]
+    },
+    "glyphs_added": 47,
+    "kerning_inherited": 63
+   }
+  }
+ },
+ "Pomeri Code": {
+  "source": "Fira Code",
+  "role": "monospaced for code (from Fira Code)",
+  "files": {
+   "Bold": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "U+0323 combining mark from dotaccent",
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      2164,
+      1000
+     ],
+     "to": [
+      2411,
+      1000
+     ]
+    },
+    "glyphs_added": 45,
+    "kerning_inherited": 0
+   },
+   "Regular": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [],
+    "synthesised": [
+     "U+0323 combining mark from dotaccent",
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": true,
+     "from": [
+      2164,
+      1000
+     ],
+     "to": [
+      2230,
+      1000
+     ]
+    },
+    "glyphs_added": 45,
+    "kerning_inherited": 0
+   }
+  }
  }
 }
