@@ -20,3 +20,16 @@ Google Fonts. Word and other programs still list them under their full names.
 
 User check (23 Dec 2026, FS, own Windows PC): install-windows.ps1 installed the fonts; in Microsoft Word,
 Pomeri Sans shows f̌ow x̌ac ǧāc daȥƶ zoǧnül with clean accents, and Ctrl+I gives the real italic.
+
+## Real-platform tests (1.3, 23 Dec 2026, GitHub Actions)
+| System | Text engine | Install | Result |
+|---|---|---|---|
+| Windows Server 2025 | WPF / DirectWrite | install-windows.ps1: 342 files registered, 100 families listed | 342/342 fonts, 40698/40698 letter forms |
+| macOS | CoreText | install-macos.command: 342 installed | 342/342 fonts, 40698/40698 letter forms |
+| Ubuntu Linux | HarfBuzz + FreeType | install-linux.sh | 342/342 fonts, 40698/40698 letter forms |
+| Chrome (device test page) | Skia + HarfBuzz | web fonts | 342/342 fonts |
+
+Accent gap: every accent in the 76 new fonts keeps at least 2.25% of the font size clear of its letter.
+Windows' modern font list also files Pomeri Grotesk Condensed and Pomeri Text Sans Condensed under
+"Pomeri Grotesk" / "Pomeri Text Sans" as a width; Word still lists them under their full names.
+
