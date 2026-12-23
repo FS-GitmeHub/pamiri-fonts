@@ -32,8 +32,13 @@ function Test-PomeriFont([string]$path) {
         if ($t -eq "name") {
           if ($len -gt 2000000) { return $false }
           $fs.Position = $off; $data = $br.ReadBytes([int]$len)
-          $text = [Text.Encoding]::BigEndianUnicode.GetString($data) + [Text.Encoding]::ASCII.GetString($data)
-          foreach ($m in $markers) { if ($text.Contains($m)) { return $true } }
+          # compare raw bytes: Latin-1 maps each byte to one character, so text at any offset is found
+          $lat = [Text.Encoding]::GetEncoding(28591)
+          $text = $lat.GetString($data)
+          foreach ($m in $markers) {
+            if ($text.Contains($m)) { return $true }
+            if ($text.Contains($lat.GetString([Text.Encoding]::BigEndianUnicode.GetBytes($m)))) { return $true }
+          }
           return $false
         }
       }
