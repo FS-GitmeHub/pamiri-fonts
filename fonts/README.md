@@ -17,9 +17,10 @@ New Pamiri alphabet by Faromuz Saidoshurov.
 
 ## Install
 
-- **Windows:** select the .ttf files → right-click → *Install for all users*.
-- **macOS:** double-click a .ttf → *Install Font* (or drag into Font Book).
-- **Linux:** copy .ttf files to `~/.local/share/fonts/`, run `fc-cache -f`.
+- **Windows:** double-click `Install/Install-Windows.bat` (all 266 fonts, no administrator rights needed).
+  Or select .ttf files in `Desktop` → right-click → *Install for all users*.
+- **macOS:** double-click `Install/install-macos.command`, or double-click a .ttf → *Install Font*.
+- **Linux:** run `bash Install/install-linux.sh`, or copy .ttf files to `~/.local/share/fonts/` and run `fc-cache -f`.
 - **Websites:** use the .woff2 files with `@font-face`, e.g.
   `@font-face { font-family: "Pomeri Sans"; src: url("PomeriSans-Regular.woff2") format("woff2"); }`
 - **Phones:** install fonts inside apps (Pomeri Klāv, the web typing page) or use them on websites.

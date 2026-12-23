@@ -3,6 +3,7 @@
 ## 1.2.1 - 18 Dec 2026
 - Tested on real Windows (Windows Server 2025, WPF/DirectWrite) and macOS (CoreText) on GitHub,
   plus Linux (HarfBuzz/FreeType).
+- Install/Install-Windows.bat added: double-click to install all fonts on Windows; the window stays open to show the result.
 - Windows installer fixed: it stopped after the first font. It now registers all 266 fonts the way
   Windows does and makes them available at once (verified: 266 files registered, 80 families listed).
 - Accent gaps: every accent now keeps at least 2% of the font size clear of its letter, so it stays
