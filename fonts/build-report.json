@@ -1,5 +1,5 @@
 {
- "Pomeri Sans": {
+ "Darwoz": {
   "source": "Noto Sans",
   "role": "general-purpose sans",
   "files": {
@@ -101,7 +101,7 @@
    }
   }
  },
- "Pomeri Serif": {
+ "Wanj": {
   "source": "Noto Serif",
   "role": "general-purpose serif",
   "files": {
@@ -206,7 +206,7 @@
    }
   }
  },
- "Pomeri Sans Mono": {
+ "Darwoz Mono": {
   "source": "Noto Sans Mono",
   "role": "monospaced",
   "files": {
@@ -260,7 +260,7 @@
    }
   }
  },
- "Pomeri Humanist": {
+ "Shokhdara": {
   "source": "Open Sans",
   "role": "web/UI sans",
   "files": {
@@ -382,7 +382,7 @@
    }
   }
  },
- "Pomeri Grotesk": {
+ "Murgab": {
   "source": "Roboto",
   "role": "Android/web sans",
   "files": {
@@ -532,7 +532,7 @@
    }
   }
  },
- "Pomeri Grotesk Mono": {
+ "Murgab Mono": {
   "source": "Roboto Mono",
   "role": "code",
   "files": {
@@ -658,7 +658,7 @@
    }
   }
  },
- "Pomeri Interface": {
+ "Ghund": {
   "source": "Inter",
   "role": "screen UI sans",
   "files": {
@@ -760,7 +760,7 @@
    }
   }
  },
- "Pomeri Text Sans": {
+ "Bartang": {
   "source": "Fira Sans",
   "role": "humanist sans",
   "files": {
@@ -862,7 +862,7 @@
    }
   }
  },
- "Pomeri Metric Sans": {
+ "Shughnan": {
   "source": "Arimo",
   "role": "same widths as Arial / Helvetica",
   "files": {
@@ -964,7 +964,7 @@
    }
   }
  },
- "Pomeri Metric Serif": {
+ "Pomeri": {
   "source": "Tinos",
   "role": "same widths as Times New Roman",
   "files": {
@@ -1093,7 +1093,7 @@
    }
   }
  },
- "Pomeri Metric Mono": {
+ "Ishkashim": {
   "source": "Cousine",
   "role": "same widths as Courier New",
   "files": {
@@ -1195,7 +1195,7 @@
    }
   }
  },
- "Pomeri Office Sans": {
+ "Rushan": {
   "source": "Carlito",
   "role": "same widths as Calibri",
   "files": {
@@ -1309,7 +1309,7 @@
    }
   }
  },
- "Pomeri Office Serif": {
+ "Wakhan": {
   "source": "Caladea",
   "role": "same widths as Cambria",
   "files": {
@@ -8119,7 +8119,7 @@
    }
   }
  },
- "Pomeri Book": {
+ "Porshinev": {
   "source": "Charis SIL",
   "role": "book serif (Charis SIL with f̌ fixed)",
   "files": {
@@ -8221,7 +8221,7 @@
    }
   }
  },
- "Pomeri Warm Sans": {
+ "Tusyan": {
   "source": "Lato",
   "role": "humanist sans (from Lato)",
   "files": {
@@ -8319,7 +8319,7 @@
    }
   }
  },
- "Pomeri Display Serif": {
+ "Shohi Tirandoz": {
   "source": "Playfair Display",
   "role": "display serif (from Playfair Display)",
   "files": {
@@ -8437,7 +8437,7 @@
    }
   }
  },
- "Pomeri Screen Serif": {
+ "Wanqala": {
   "source": "Merriweather",
   "role": "serif for screens (from Merriweather)",
   "files": {
@@ -8665,7 +8665,7 @@
    }
   }
  },
- "Pomeri Plain Sans": {
+ "Lal": {
   "source": "Source Sans 3",
   "role": "sans (from Source Sans 3)",
   "files": {
@@ -8783,7 +8783,7 @@
    }
   }
  },
- "Pomeri Interface Tight": {
+ "Ghund Tight": {
   "source": "Inter Tight",
   "role": "tight sans (from Inter Tight)",
   "files": {
@@ -9243,7 +9243,7 @@
    }
   }
  },
- "Pomeri Text Sans Condensed": {
+ "Bartang Condensed": {
   "source": "Fira Sans Condensed",
   "role": "condensed sans (from Fira Sans Condensed)",
   "files": {
@@ -9341,7 +9341,7 @@
    }
   }
  },
- "Pomeri Grotesk Condensed": {
+ "Murgab Condensed": {
   "source": "Roboto Condensed",
   "role": "condensed sans (from Roboto Condensed)",
   "files": {
@@ -9487,7 +9487,7 @@
    }
   }
  },
- "Pomeri Elegant Sans": {
+ "Sarez": {
   "source": "Raleway",
   "role": "elegant sans (from Raleway)",
   "files": {
@@ -9607,7 +9607,7 @@
    }
   }
  },
- "Pomeri Story Serif": {
+ "Darmorakht": {
   "source": "Lora",
   "role": "book serif (from Lora)",
   "files": {
@@ -9725,7 +9725,7 @@
    }
   }
  },
- "Pomeri Civic Sans": {
+ "Suchon": {
   "source": "PT Sans",
   "role": "sans (from PT Sans)",
   "files": {
@@ -9863,7 +9863,7 @@
    }
   }
  },
- "Pomeri Civic Serif": {
+ "Bachor": {
   "source": "PT Serif",
   "role": "serif (from PT Serif)",
   "files": {
@@ -10493,6 +10493,154 @@
      ]
     },
     "glyphs_added": 45,
+    "kerning_inherited": 0
+   }
+  }
+ },
+ "Kharagh": {
+  "source": "P052 (URW++)",
+  "role": "book serif, Palatino Linotype look-alike",
+  "files": {
+   "Bold": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [
+     "Ķ",
+     "ķ",
+     "Ģ",
+     "J̣",
+     "j̣",
+     "k̊",
+     "X̌̊",
+     "Ǧ̊"
+    ],
+    "synthesised": [
+     "U+030C combining mark from caron",
+     "U+030A combining mark from ring",
+     "U+0323 combining mark from dotaccent",
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "U+0327 combining mark from cedilla",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": false,
+     "reason": "no USE_TYPO_METRICS: line spacing would change",
+     "need_top": 2226,
+     "win": 1914
+    },
+    "glyphs_added": 49,
+    "kerning_inherited": 0
+   },
+   "BoldItalic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [
+     "f̌",
+     "Ķ",
+     "ķ",
+     "Ģ",
+     "J̣",
+     "j̣",
+     "k̊",
+     "X̌̊",
+     "Ǧ̊"
+    ],
+    "synthesised": [
+     "U+030C combining mark from caron",
+     "U+030A combining mark from ring",
+     "U+0323 combining mark from dotaccent",
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "U+0327 combining mark from cedilla",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": false,
+     "reason": "no USE_TYPO_METRICS: line spacing would change",
+     "need_top": 2264,
+     "win": 1914
+    },
+    "glyphs_added": 49,
+    "kerning_inherited": 0
+   },
+   "Italic": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [
+     "Ķ",
+     "ķ",
+     "Ģ",
+     "J̣",
+     "j̣",
+     "k̊",
+     "X̌̊",
+     "Ǧ̊"
+    ],
+    "synthesised": [
+     "U+030C combining mark from caron",
+     "U+030A combining mark from ring",
+     "U+0323 combining mark from dotaccent",
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "U+0327 combining mark from cedilla",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": false,
+     "reason": "no USE_TYPO_METRICS: line spacing would change",
+     "need_top": 2238,
+     "win": 1920
+    },
+    "glyphs_added": 49,
+    "kerning_inherited": 0
+   },
+   "Regular": {
+    "pass": true,
+    "letters": "119/119",
+    "carons": "16/16",
+    "untouched": true,
+    "ots_ttf": true,
+    "ots_woff2": true,
+    "clip_warnings": [
+     "J̣",
+     "j̣",
+     "k̊",
+     "X̌̊",
+     "Ǧ̊"
+    ],
+    "synthesised": [
+     "U+030C combining mark from caron",
+     "U+030A combining mark from ring",
+     "U+0323 combining mark from dotaccent",
+     "Ƶ U+01B5 synthesised (bar) - design review",
+     "ƶ U+01B6 synthesised (bar) - design review",
+     "U+0327 combining mark from cedilla",
+     "Ȥ U+0224 synthesised (hook) - design review",
+     "ȥ U+0225 synthesised (hook) - design review"
+    ],
+    "win_metrics": {
+     "raised": false,
+     "reason": "no USE_TYPO_METRICS: line spacing would change",
+     "need_top": 2239,
+     "win": 1931
+    },
+    "glyphs_added": 49,
     "kerning_inherited": 0
    }
   }

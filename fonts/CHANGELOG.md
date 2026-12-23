@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.4 - 23 Dec 2026
+- The 12 most-used families are named after places in the Pamir: Pomeri (Times New Roman widths, was
+  Pomeri Metric Serif), Shughnan (Arial, was Pomeri Metric Sans), Rushan (Calibri, was Pomeri Office Sans),
+  Wakhan (Cambria, was Pomeri Office Serif), Ishkashim (Courier New, was Pomeri Metric Mono), Darwoz (was
+  Pomeri Sans), Wanj (was Pomeri Serif), Murgab (was Pomeri Grotesk), Shokhdara (was Pomeri Humanist),
+  Ghund (was Pomeri Interface), Porshinev (was Pomeri Book), Tusyan (was Pomeri Warm Sans); with Darwoz Mono,
+  Murgab Mono, Murgab Condensed and Ghund Tight. Eight more: Bartang and Bartang Condensed (was Pomeri Text
+  Sans), Sarez (was Pomeri Elegant Sans), Lal (was Pomeri Plain Sans), Shohi Tirandoz (was Pomeri Display Serif),
+  Wanqala (was Pomeri Screen Serif), Darmorakht (was Pomeri Story Serif), Suchon (was Pomeri Civic Sans),
+  Bachor (was Pomeri Civic Serif). The letters are unchanged.
+- New: Kharagh, a Palatino Linotype look-alike (from URW's P052, with Russian and Tajik letters), 4 styles.
+  Licence: GNU AGPL v3 with font exception (documents are not affected).
+- The installers remove fonts installed under the old names, so they don't appear twice.
+- 101 families / 346 fonts.
+
 ## 1.3 - 23 Dec 2026
 - 100 families / 342 fonts (was 80 / 266). Added 20 of the most-used Google Fonts families that cover
   Cyrillic, under new names because their licences or trademark notices don't allow the original name

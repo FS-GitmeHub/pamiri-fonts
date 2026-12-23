@@ -10,8 +10,23 @@ New-Item -ItemType Directory -Force -Path $dest | Out-Null
 if (-not (Test-Path $reg)) { New-Item -Path $reg -Force | Out-Null }
 Add-Type -Namespace PomeriInstall -Name Native -MemberDefinition @'
 [DllImport("gdi32.dll", CharSet = CharSet.Unicode)] public static extern int AddFontResourceW(string file);
+[DllImport("gdi32.dll", CharSet = CharSet.Unicode)] public static extern int RemoveFontResourceW(string file);
 [DllImport("user32.dll", CharSet = CharSet.Unicode)] public static extern IntPtr SendMessageTimeoutW(IntPtr hWnd, uint msg, IntPtr wParam, IntPtr lParam, uint flags, uint timeout, out IntPtr result);
 '@
+# Fonts renamed in 1.4: remove copies installed under the old names, so they don't show twice.
+$oldNames = @("PomeriMetricSerif", "PomeriMetricSans", "PomeriOfficeSans", "PomeriOfficeSerif", "PomeriMetricMono", "PomeriSans", "PomeriSerif", "PomeriGrotesk", "PomeriHumanist", "PomeriInterface", "PomeriBook", "PomeriWarmSans", "PomeriSansMono", "PomeriGroteskMono", "PomeriGroteskCondensed", "PomeriInterfaceTight", "PomeriTextSans", "PomeriTextSansCondensed", "PomeriElegantSans", "PomeriPlainSans", "PomeriDisplaySerif", "PomeriScreenSerif", "PomeriStorySerif", "PomeriCivicSans", "PomeriCivicSerif")
+$removed = 0
+foreach ($o in $oldNames) {
+  foreach ($old in Get-ChildItem -Path $dest -Filter "$o-*.ttf" -ErrorAction SilentlyContinue) {
+    try {
+      [void][PomeriInstall.Native]::RemoveFontResourceW($old.FullName)
+      Remove-ItemProperty -Path $reg -Name ($old.BaseName + " (TrueType)") -ErrorAction SilentlyContinue
+      Remove-Item $old.FullName -Force
+      $removed++
+    } catch { }
+  }
+}
+if ($removed -gt 0) { Write-Host "Removed $removed fonts installed under their old names." }
 $n = 0; $failed = @()
 foreach ($f in Get-ChildItem -Path $src -Recurse -Filter *.ttf) {
   $target = Join-Path $dest $f.Name

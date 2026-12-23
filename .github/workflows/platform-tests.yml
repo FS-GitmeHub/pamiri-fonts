@@ -33,16 +33,18 @@ jobs:
           New-Item -ItemType Directory -Force -Path results | Out-Null
           powershell -ExecutionPolicy Bypass -File fonts\Install\install-windows.ps1
           if ($LASTEXITCODE -ne 0) { throw "installer failed" }
-          $reg = (Get-ItemProperty "HKCU:\Software\Microsoft\Windows NT\CurrentVersion\Fonts").PSObject.Properties | Where-Object { $_.Name -like "*Pomeri*" } | Measure-Object
-          $fam = powershell -NoProfile -Command "Add-Type -AssemblyName System.Drawing; ((New-Object System.Drawing.Text.InstalledFontCollection).Families | Where-Object { `$_.Name -like '*Pomeri*' } | Measure-Object).Count"
-          "Installer: $($reg.Count) font files registered; Windows lists $fam Pomeri font families" | Tee-Object -FilePath results\install-check.txt
+          $files = Get-ChildItem fonts\Desktop -Recurse -Filter *.ttf | ForEach-Object { $_.BaseName }
+          $dirs = (Get-ChildItem fonts\Desktop -Directory | ForEach-Object { $_.Name }) -join "|"
+          $reg = (Get-ItemProperty "HKCU:\Software\Microsoft\Windows NT\CurrentVersion\Fonts").PSObject.Properties | Where-Object { $files -contains ($_.Name -replace ' \(TrueType\)$','') } | Measure-Object
+          $fam = powershell -NoProfile -Command "Add-Type -AssemblyName System.Drawing; `$d='$dirs'.Split('|'); ((New-Object System.Drawing.Text.InstalledFontCollection).Families | Where-Object { `$d -contains (`$_.Name -replace ' ','') } | Measure-Object).Count"
+          "Installer: $($reg.Count) of $($files.Count) font files registered; Windows lists $fam of $((Get-ChildItem fonts\Desktop -Directory).Count) font families" | Tee-Object -FilePath results\install-check.txt
           powershell -Sta -ExecutionPolicy Bypass -File tests\windows\test-windows.ps1 -FontsDir fonts\Desktop -OutDir results -NoOpen
           if ($LASTEXITCODE -ne 0) { throw "test failed to run" }
       - name: macOS (install script + CoreText)
         if: runner.os == 'macOS'
         run: |
           bash fonts/Install/install-macos.command
-          echo "Installed Pomeri fonts: $(ls ~/Library/Fonts | grep -ci pomeri)" | tee install-check.txt
+          echo "Installed: $(find fonts/Desktop -name '*.ttf' -exec basename {} \; | while read f; do [ -f ~/Library/Fonts/"$f" ] && echo x; done | wc -l | tr -d ' ') of $(find fonts/Desktop -name '*.ttf' | wc -l | tr -d ' ') font files" | tee install-check.txt
           swiftc -O tests/render_macos.swift -o render_macos
           find fonts/Desktop -name '*.ttf' | sort | while read f; do ./render_macos "$f" tests/strings.txt "render/$(basename "$f" .ttf)"; done
           python tests/analyze.py render tests/forms.json tests/strings.txt macos results
