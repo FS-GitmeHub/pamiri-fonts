@@ -1,9 +1,9 @@
-Shohi Tirandoz is a Modified Version of Playfair Display, extended with the New Pamiri (Pomeri) letters.
+Shohi Tirandoz is a Modified Version of Mulish, extended with the New Pamiri (Pomeri) letters.
 New Pamiri alphabet by Faromuz Saidoshurov.
 It is released under the same SIL Open Font License 1.1 as the original, reproduced below with the
 original copyright notice. The name was changed as the licence and the original trademark notices require.
 
-Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display"
+Copyright 2016 The Mulish Project Authors (https://github.com/googlefonts/mulish)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

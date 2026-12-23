@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.5 - 23 Dec 2026
+- Names follow usage: number 1 is the most widely used font. The first ten: 1 Pamiri (Times New Roman widths),
+  2 Shughnan (Arial), 3 Rushan (Calibri), 4 Iskashim (Cambria), 5 Wakhan (Courier New), 6 Sariqol (Palatino
+  Linotype look-alike), 7 Wanj (Roboto), 8 Darwoz (Open Sans), 9 Murghob (Inter), 10 Bartang (Montserrat).
+- From number 11 on, names rotate: a place in Tajikistan, a place in Sarikol, a place in Afghanistan
+  (66 families in all). Sister fonts take the main name (Wanj Condensed, Wanj Mono, Bartang Alternates…).
+- Several names moved to other fonts (for example Wanj was Noto Serif and is now Roboto). The 18 least-used
+  families keep a "Pomeri" name; Charis SIL is Pomeri Book again.
+- The installers remove every font installed under a name that is no longer in the package (90 old names).
+- Letters unchanged; 101 families / 346 fonts.
+
 ## 1.4 - 23 Dec 2026
 - The 12 most-used families are named after places in the Pamir: Pomeri (Times New Roman widths, was
   Pomeri Metric Serif), Shughnan (Arial, was Pomeri Metric Sans), Rushan (Calibri, was Pomeri Office Sans),

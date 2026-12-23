@@ -1,9 +1,9 @@
-Tusyan is a Modified Version of Lato, extended with the New Pamiri (Pomeri) letters.
+Tusyan is a Modified Version of Raleway, extended with the New Pamiri (Pomeri) letters.
 New Pamiri alphabet by Faromuz Saidoshurov.
 It is released under the same SIL Open Font License 1.1 as the original, reproduced below with the
 original copyright notice. The name was changed as the licence and the original trademark notices require.
 
-Copyright (c) 2010-2014 by tyPoland Lukasz Dziedzic (team@latofonts.com) with Reserved Font Name "Lato"
+Copyright 2010 The Raleway Project Authors (impallari@gmail.com), with Reserved Font Name "Raleway".
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

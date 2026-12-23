@@ -1,9 +1,9 @@
-Sarez is a Modified Version of Raleway, extended with the New Pamiri (Pomeri) letters.
+Sarez is a Modified Version of Figtree, extended with the New Pamiri (Pomeri) letters.
 New Pamiri alphabet by Faromuz Saidoshurov.
 It is released under the same SIL Open Font License 1.1 as the original, reproduced below with the
 original copyright notice. The name was changed as the licence and the original trademark notices require.
 
-Copyright 2010 The Raleway Project Authors (impallari@gmail.com), with Reserved Font Name "Raleway".
+Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

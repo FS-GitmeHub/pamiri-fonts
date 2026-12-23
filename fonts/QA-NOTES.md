@@ -1,10 +1,10 @@
-Font names below are those of 1.4 (see CHANGELOG.md for the old names).
+Font names follow version 1.5; where a note is older, the original font is given in brackets (see CHANGELOG.md for the name history).
 
 # QA notes — reviewed exception
 
 | File | Letters | Whose glyph | Verdict |
 |---|---|---|---|
-| Wanj Italic | ě, ǐ — caron slightly off the strict centring limit | original Noto Serif Italic design, unchanged | accepted (designer's italic accent placement) |
+| Kharagh Italic (Noto Serif Italic) | ě, ǐ — caron slightly off the strict centring limit | original Noto Serif Italic design, unchanged | accepted (designer's italic accent placement) |
 
 Every other file passes every check. Handwriting families (hand-drawn carons) are judged on accent
 presence, clearance and two-armed V shape; their exact symmetry is left to visual review in the specimen.
@@ -21,7 +21,7 @@ Note for Windows: its modern font list files Barlow Condensed / Semi Condensed P
 Google Fonts. Word and other programs still list them under their full names.
 
 User check (23 Dec 2026, FS, own Windows PC): install-windows.ps1 installed the fonts; in Microsoft Word,
-Darwoz shows f̌ow x̌ac ǧāc daȥƶ zoǧnül with clean accents, and Ctrl+I gives the real italic.
+Rankul (Noto Sans; then called Pomeri Sans) shows f̌ow x̌ac ǧāc daȥƶ zoǧnül with clean accents, and Ctrl+I gives the real italic.
 
 ## Real-platform tests (1.3, 23 Dec 2026, GitHub Actions)
 | System | Text engine | Install | Result |
@@ -32,8 +32,8 @@ Darwoz shows f̌ow x̌ac ǧāc daȥƶ zoǧnül with clean accents, and Ctrl+I gi
 | Chrome (device test page) | Skia + HarfBuzz | web fonts | 342/342 fonts |
 
 Accent gap: every accent in the 76 new fonts keeps at least 2.25% of the font size clear of its letter.
-Windows' modern font list also files Murgab Condensed and Bartang Condensed under
-"Murgab" / "Bartang" as a width; Word still lists them under their full names.
+Windows' modern font list also files Wanj Condensed (Roboto Condensed) and Suchon Condensed (Fira Sans Condensed) under
+"Wanj" / "Suchon" as a width; Word still lists them under their full names.
 
 ## Real-platform tests (1.4, 23 Dec 2026, GitHub Actions)
 | System | Text engine | Install | Result |

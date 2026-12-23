@@ -1,13 +1,13 @@
-Wanj is a Modified Version of Noto Serif, extended with the New Pamiri (Pomeri) letters.
+Wanj is a Modified Version of Roboto, extended with the New Pamiri (Pomeri) letters.
 New Pamiri alphabet by Faromuz Saidoshurov.
 It is released under the same SIL Open Font License 1.1 as the original, reproduced below with the
 original copyright notice. The name was changed as the licence and the original trademark notices require.
 
-Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
+Copyright 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-classic)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-https://scripts.sil.org/OFL
+https://openfontlicense.org
 
 
 -----------------------------------------------------------

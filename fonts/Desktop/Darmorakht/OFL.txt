@@ -1,13 +1,13 @@
-Darmorakht is a Modified Version of Lora, extended with the New Pamiri (Pomeri) letters.
+Darmorakht is a Modified Version of Inconsolata, extended with the New Pamiri (Pomeri) letters.
 New Pamiri alphabet by Faromuz Saidoshurov.
 It is released under the same SIL Open Font License 1.1 as the original, reproduced below with the
 original copyright notice. The name was changed as the licence and the original trademark notices require.
 
-Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name "Lora".
+Copyright 2006 The Inconsolata Project Authors
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-https://scripts.sil.org/OFL
+http://scripts.sil.org/OFL
 
 
 -----------------------------------------------------------

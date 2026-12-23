@@ -1,5 +1,5 @@
 {
- "Darwoz": {
+ "Rankul": {
   "source": "Noto Sans",
   "role": "general-purpose sans",
   "files": {
@@ -101,7 +101,7 @@
    }
   }
  },
- "Wanj": {
+ "Kharagh": {
   "source": "Noto Serif",
   "role": "general-purpose serif",
   "files": {
@@ -206,7 +206,7 @@
    }
   }
  },
- "Darwoz Mono": {
+ "Rankul Mono": {
   "source": "Noto Sans Mono",
   "role": "monospaced",
   "files": {
@@ -260,7 +260,7 @@
    }
   }
  },
- "Shokhdara": {
+ "Darwoz": {
   "source": "Open Sans",
   "role": "web/UI sans",
   "files": {
@@ -382,7 +382,7 @@
    }
   }
  },
- "Murgab": {
+ "Wanj": {
   "source": "Roboto",
   "role": "Android/web sans",
   "files": {
@@ -532,7 +532,7 @@
    }
   }
  },
- "Murgab Mono": {
+ "Wanj Mono": {
   "source": "Roboto Mono",
   "role": "code",
   "files": {
@@ -658,7 +658,7 @@
    }
   }
  },
- "Ghund": {
+ "Murghob": {
   "source": "Inter",
   "role": "screen UI sans",
   "files": {
@@ -760,7 +760,7 @@
    }
   }
  },
- "Bartang": {
+ "Suchon": {
   "source": "Fira Sans",
   "role": "humanist sans",
   "files": {
@@ -964,7 +964,7 @@
    }
   }
  },
- "Pomeri": {
+ "Pamiri": {
   "source": "Tinos",
   "role": "same widths as Times New Roman",
   "files": {
@@ -1093,7 +1093,7 @@
    }
   }
  },
- "Ishkashim": {
+ "Wakhan": {
   "source": "Cousine",
   "role": "same widths as Courier New",
   "files": {
@@ -1309,7 +1309,7 @@
    }
   }
  },
- "Wakhan": {
+ "Iskashim": {
   "source": "Caladea",
   "role": "same widths as Cambria",
   "files": {
@@ -1435,7 +1435,7 @@
    }
   }
  },
- "Montserrat Pomeri": {
+ "Bartang": {
   "source": "Montserrat",
   "role": "geometric display sans",
   "files": {
@@ -1549,7 +1549,7 @@
    }
   }
  },
- "Nunito Pomeri": {
+ "Argo": {
   "source": "Nunito",
   "role": "rounded sans",
   "files": {
@@ -1671,7 +1671,7 @@
    }
   }
  },
- "Work Sans Pomeri": {
+ "Nurawat": {
   "source": "Work Sans",
   "role": "grotesque sans",
   "files": {
@@ -1793,7 +1793,7 @@
    }
   }
  },
- "EB Garamond Pomeri": {
+ "Kuronat Munjan": {
   "source": "EB Garamond",
   "role": "book serif (Garamond)",
   "files": {
@@ -2017,7 +2017,7 @@
    }
   }
  },
- "Oswald Pomeri": {
+ "Arghanj Khwa": {
   "source": "Oswald",
   "role": "sans",
   "files": {
@@ -2081,7 +2081,7 @@
    }
   }
  },
- "Nunito Sans Pomeri": {
+ "Argo Sans": {
   "source": "Nunito Sans",
   "role": "sans",
   "files": {
@@ -2203,7 +2203,7 @@
    }
   }
  },
- "Rubik Pomeri": {
+ "Baharak": {
   "source": "Rubik",
   "role": "sans",
   "files": {
@@ -2329,7 +2329,7 @@
    }
   }
  },
- "Plus Jakarta Sans Pomeri": {
+ "Bostan": {
   "source": "Plus Jakarta Sans",
   "role": "sans",
   "files": {
@@ -2451,7 +2451,7 @@
    }
   }
  },
- "Barlow Pomeri": {
+ "Zarafshat": {
   "source": "Barlow",
   "role": "sans",
   "files": {
@@ -2573,7 +2573,7 @@
    }
   }
  },
- "Mulish Pomeri": {
+ "Shohi Tirandoz": {
   "source": "Mulish",
   "role": "sans",
   "files": {
@@ -2695,7 +2695,7 @@
    }
   }
  },
- "Cormorant Garamond Pomeri": {
+ "Kilik": {
   "source": "Cormorant Garamond",
   "role": "serif",
   "files": {
@@ -2817,7 +2817,7 @@
    }
   }
  },
- "Inconsolata Pomeri": {
+ "Darmorakht": {
   "source": "Inconsolata",
   "role": "sans",
   "files": {
@@ -2881,7 +2881,7 @@
    }
   }
  },
- "Barlow Condensed Pomeri": {
+ "Zarafshat Condensed": {
   "source": "Barlow Condensed",
   "role": "sans",
   "files": {
@@ -3003,7 +3003,7 @@
    }
   }
  },
- "Titillium Web Pomeri": {
+ "Kuhistan": {
   "source": "Titillium Web",
   "role": "sans",
   "files": {
@@ -3127,7 +3127,7 @@
    }
   }
  },
- "Instrument Serif Pomeri": {
+ "Varshadeh": {
   "source": "Instrument Serif",
   "role": "serif",
   "files": {
@@ -3197,7 +3197,7 @@
    }
   }
  },
- "Schibsted Grotesk Pomeri": {
+ "Tiznap": {
   "source": "Schibsted Grotesk",
   "role": "sans",
   "files": {
@@ -3319,7 +3319,7 @@
    }
   }
  },
- "Public Sans Pomeri": {
+ "Maimay": {
   "source": "Public Sans",
   "role": "sans",
   "files": {
@@ -3441,7 +3441,7 @@
    }
   }
  },
- "Caveat Pomeri": {
+ "Waqia": {
   "source": "Caveat",
   "role": "handwriting",
   "files": {
@@ -3505,7 +3505,7 @@
    }
   }
  },
- "Instrument Sans Pomeri": {
+ "Varshadeh Sans": {
   "source": "Instrument Sans",
   "role": "sans",
   "files": {
@@ -3639,7 +3639,7 @@
    }
   }
  },
- "Geist Mono Pomeri": {
+ "Tagarma Mono": {
   "source": "Geist Mono",
   "role": "monospaced",
   "files": {
@@ -3761,7 +3761,7 @@
    }
   }
  },
- "Onest Pomeri": {
+ "Burungsal": {
   "source": "Onest",
   "role": "sans",
   "files": {
@@ -3825,7 +3825,7 @@
    }
   }
  },
- "Cinzel Pomeri": {
+ "Shuhada": {
   "source": "Cinzel",
   "role": "serif",
   "files": {
@@ -3891,7 +3891,7 @@
    }
   }
  },
- "Hanken Grotesk Pomeri": {
+ "Tagab": {
   "source": "Hanken Grotesk",
   "role": "sans",
   "files": {
@@ -4013,7 +4013,7 @@
    }
   }
  },
- "Bodoni Moda Pomeri": {
+ "Tishkan": {
   "source": "Bodoni Moda",
   "role": "serif",
   "files": {
@@ -4135,7 +4135,7 @@
    }
   }
  },
- "Epilogue Pomeri": {
+ "Warduj": {
   "source": "Epilogue",
   "role": "sans",
   "files": {
@@ -4257,7 +4257,7 @@
    }
   }
  },
- "Unbounded Pomeri": {
+ "Yaftali Sufla": {
   "source": "Unbounded",
   "role": "sans",
   "files": {
@@ -4317,7 +4317,7 @@
    }
   }
  },
- "Great Vibes Pomeri": {
+ "Yawan": {
   "source": "Great Vibes",
   "role": "handwriting",
   "files": {
@@ -4350,7 +4350,7 @@
    }
   }
  },
- "Cormorant Pomeri": {
+ "Kilik Display": {
   "source": "Cormorant",
   "role": "serif",
   "files": {
@@ -5054,7 +5054,7 @@
    }
   }
  },
- "Montserrat Alternates Pomeri": {
+ "Bartang Alternates": {
   "source": "Montserrat Alternates",
   "role": "sans",
   "files": {
@@ -5176,7 +5176,7 @@
    }
   }
  },
- "DM Sans Pomeri": {
+ "Shokhdara": {
   "source": "DM Sans",
   "role": "sans",
   "files": {
@@ -5310,7 +5310,7 @@
    }
   }
  },
- "Manrope Pomeri": {
+ "Buyluk": {
   "source": "Manrope",
   "role": "sans",
   "files": {
@@ -5382,7 +5382,7 @@
    }
   }
  },
- "Outfit Pomeri": {
+ "Ghund": {
   "source": "Outfit",
   "role": "sans",
   "files": {
@@ -5452,7 +5452,7 @@
    }
   }
  },
- "Figtree Pomeri": {
+ "Sarez": {
   "source": "Figtree",
   "role": "sans",
   "files": {
@@ -5586,7 +5586,7 @@
    }
   }
  },
- "Archivo Black Pomeri": {
+ "Jurm": {
   "source": "Archivo Black",
   "role": "sans",
   "files": {
@@ -5625,7 +5625,7 @@
    }
   }
  },
- "Jost Pomeri": {
+ "Raskam": {
   "source": "Jost",
   "role": "sans",
   "files": {
@@ -5751,7 +5751,7 @@
    }
   }
  },
- "Space Grotesk Pomeri": {
+ "Khwahan": {
   "source": "Space Grotesk",
   "role": "sans",
   "files": {
@@ -5815,7 +5815,7 @@
    }
   }
  },
- "Smooch Sans Pomeri": {
+ "Dafdar": {
   "source": "Smooch Sans",
   "role": "sans",
   "files": {
@@ -5879,7 +5879,7 @@
    }
   }
  },
- "Bricolage Grotesque Pomeri": {
+ "Baldir": {
   "source": "Bricolage Grotesque",
   "role": "sans",
   "files": {
@@ -5947,7 +5947,7 @@
    }
   }
  },
- "Anton Pomeri": {
+ "Bachor": {
   "source": "Anton",
   "role": "display",
   "files": {
@@ -5980,7 +5980,7 @@
    }
   }
  },
- "Fraunces Pomeri": {
+ "Kuf Ab": {
   "source": "Fraunces",
   "role": "serif",
   "files": {
@@ -6104,7 +6104,7 @@
    }
   }
  },
- "Geist Pomeri": {
+ "Tagarma": {
   "source": "Geist",
   "role": "sans",
   "files": {
@@ -6226,7 +6226,7 @@
    }
   }
  },
- "Sora Pomeri": {
+ "Raghistan": {
   "source": "Sora",
   "role": "sans",
   "files": {
@@ -6292,7 +6292,7 @@
    }
   }
  },
- "Urbanist Pomeri": {
+ "Shahri Buzurg": {
   "source": "Urbanist",
   "role": "sans",
   "files": {
@@ -6422,7 +6422,7 @@
    }
   }
  },
- "Fredoka Pomeri": {
+ "Mariang": {
   "source": "Fredoka",
   "role": "sans",
   "files": {
@@ -6492,7 +6492,7 @@
    }
   }
  },
- "Red Hat Display Pomeri": {
+ "Shikay": {
   "source": "Red Hat Display",
   "role": "sans",
   "files": {
@@ -6618,7 +6618,7 @@
    }
   }
  },
- "Barlow Semi Condensed Pomeri": {
+ "Zarafshat Semi Condensed": {
   "source": "Barlow Semi Condensed",
   "role": "sans",
   "files": {
@@ -6740,7 +6740,7 @@
    }
   }
  },
- "Exo 2 Pomeri": {
+ "Datung": {
   "source": "Exo 2",
   "role": "sans",
   "files": {
@@ -6862,7 +6862,7 @@
    }
   }
  },
- "Pacifico Pomeri": {
+ "Kogoshluk": {
   "source": "Pacifico",
   "role": "handwriting",
   "files": {
@@ -6897,7 +6897,7 @@
    }
   }
  },
- "DM Mono Pomeri": {
+ "Shokhdara Mono": {
   "source": "DM Mono",
   "role": "monospaced",
   "files": {
@@ -6965,7 +6965,7 @@
    }
   }
  },
- "Space Mono Pomeri": {
+ "Khwahan Mono": {
   "source": "Space Mono",
   "role": "monospaced",
   "files": {
@@ -7087,7 +7087,7 @@
    }
   }
  },
- "Be Vietnam Pro Pomeri": {
+ "Yumgan": {
   "source": "Be Vietnam Pro",
   "role": "sans",
   "files": {
@@ -7209,7 +7209,7 @@
    }
   }
  },
- "Albert Sans Pomeri": {
+ "Zebak": {
   "source": "Albert Sans",
   "role": "sans",
   "files": {
@@ -7867,7 +7867,7 @@
    }
   }
  },
- "Red Hat Text Pomeri": {
+ "Shikay Text": {
   "source": "Red Hat Text",
   "role": "sans",
   "files": {
@@ -8119,7 +8119,7 @@
    }
   }
  },
- "Porshinev": {
+ "Pomeri Book": {
   "source": "Charis SIL",
   "role": "book serif (Charis SIL with f̌ fixed)",
   "files": {
@@ -8221,7 +8221,7 @@
    }
   }
  },
- "Tusyan": {
+ "Porshinev": {
   "source": "Lato",
   "role": "humanist sans (from Lato)",
   "files": {
@@ -8319,7 +8319,7 @@
    }
   }
  },
- "Shohi Tirandoz": {
+ "Alichor": {
   "source": "Playfair Display",
   "role": "display serif (from Playfair Display)",
   "files": {
@@ -8437,7 +8437,7 @@
    }
   }
  },
- "Wanqala": {
+ "Darayim": {
   "source": "Merriweather",
   "role": "serif for screens (from Merriweather)",
   "files": {
@@ -8547,7 +8547,7 @@
    }
   }
  },
- "Pomeri Dev Mono": {
+ "Lal": {
   "source": "JetBrains Mono",
   "role": "monospaced (from JetBrains Mono)",
   "files": {
@@ -8665,7 +8665,7 @@
    }
   }
  },
- "Lal": {
+ "Wanqala": {
   "source": "Source Sans 3",
   "role": "sans (from Source Sans 3)",
   "files": {
@@ -8783,7 +8783,7 @@
    }
   }
  },
- "Ghund Tight": {
+ "Murghob Tight": {
   "source": "Inter Tight",
   "role": "tight sans (from Inter Tight)",
   "files": {
@@ -8881,7 +8881,7 @@
    }
   }
  },
- "Pomeri Plain Serif": {
+ "Wanqala Serif": {
   "source": "Source Serif 4",
   "role": "serif (from Source Serif 4)",
   "files": {
@@ -9243,7 +9243,7 @@
    }
   }
  },
- "Bartang Condensed": {
+ "Suchon Condensed": {
   "source": "Fira Sans Condensed",
   "role": "condensed sans (from Fira Sans Condensed)",
   "files": {
@@ -9341,7 +9341,7 @@
    }
   }
  },
- "Murgab Condensed": {
+ "Wanj Condensed": {
   "source": "Roboto Condensed",
   "role": "condensed sans (from Roboto Condensed)",
   "files": {
@@ -9487,7 +9487,7 @@
    }
   }
  },
- "Sarez": {
+ "Tusyan": {
   "source": "Raleway",
   "role": "elegant sans (from Raleway)",
   "files": {
@@ -9607,7 +9607,7 @@
    }
   }
  },
- "Darmorakht": {
+ "Fayzabad": {
   "source": "Lora",
   "role": "book serif (from Lora)",
   "files": {
@@ -9725,7 +9725,7 @@
    }
   }
  },
- "Suchon": {
+ "Khash": {
   "source": "PT Sans",
   "role": "sans (from PT Sans)",
   "files": {
@@ -9863,7 +9863,7 @@
    }
   }
  },
- "Bachor": {
+ "Kishm": {
   "source": "PT Serif",
   "role": "serif (from PT Serif)",
   "files": {
@@ -10011,7 +10011,7 @@
    }
   }
  },
- "Pomeri Gothic": {
+ "Subashi": {
   "source": "Libre Franklin",
   "role": "gothic sans (from Libre Franklin)",
   "files": {
@@ -10129,7 +10129,7 @@
    }
   }
  },
- "Pomeri Highway Sans": {
+ "Zorkul": {
   "source": "Overpass",
   "role": "signage sans (from Overpass)",
   "files": {
@@ -10433,7 +10433,7 @@
    }
   }
  },
- "Pomeri Code": {
+ "Suchon Code": {
   "source": "Fira Code",
   "role": "monospaced for code (from Fira Code)",
   "files": {
@@ -10497,7 +10497,7 @@
    }
   }
  },
- "Kharagh": {
+ "Sariqol": {
   "source": "P052 (URW++)",
   "role": "book serif, Palatino Linotype look-alike",
   "files": {

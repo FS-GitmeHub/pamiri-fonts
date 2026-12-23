@@ -1,9 +1,9 @@
-Ghund is a Modified Version of Inter, extended with the New Pamiri (Pomeri) letters.
+Ghund is a Modified Version of Outfit, extended with the New Pamiri (Pomeri) letters.
 New Pamiri alphabet by Faromuz Saidoshurov.
 It is released under the same SIL Open Font License 1.1 as the original, reproduced below with the
 original copyright notice. The name was changed as the licence and the original trademark notices require.
 
-Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

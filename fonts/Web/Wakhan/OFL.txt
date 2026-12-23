@@ -1,13 +1,13 @@
-Wakhan is a Modified Version of Caladea, extended with the New Pamiri (Pomeri) letters.
+Wakhan is a Modified Version of Cousine, extended with the New Pamiri (Pomeri) letters.
 New Pamiri alphabet by Faromuz Saidoshurov.
 It is released under the same SIL Open Font License 1.1 as the original, reproduced below with the
 original copyright notice. The name was changed as the licence and the original trademark notices require.
 
-Copyright 2012 The Caladea Project Authors (https://github.com/huertatipografica/Caladea)
+Copyright 2026 The Cousine Project Authors (https://github.com/googlefonts/cousine)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-http://scripts.sil.org/OFL
+https://openfontlicense.org
 
 
 -----------------------------------------------------------

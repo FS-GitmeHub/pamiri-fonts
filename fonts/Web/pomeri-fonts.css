@@ -1,68 +1,53 @@
-/* Pomeri Fonts 1.4 - New Pamiri alphabet by Faromuz Saidoshurov. Licences: OFL 1.1 (Kharagh: AGPL v3 with font exception), see each folder */
-@font-face { font-family: "Albert Sans Pomeri"; src: url("AlbertSansPomeri/AlbertSansPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Albert Sans Pomeri"; src: url("AlbertSansPomeri/AlbertSansPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Albert Sans Pomeri"; src: url("AlbertSansPomeri/AlbertSansPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Albert Sans Pomeri"; src: url("AlbertSansPomeri/AlbertSansPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+/* Pomeri Fonts 1.5 - New Pamiri alphabet by Faromuz Saidoshurov. Licences: OFL 1.1 (Kharagh: AGPL v3 with font exception), see each folder */
 @font-face { font-family: "Alegreya Sans Pomeri"; src: url("AlegreyaSansPomeri/AlegreyaSansPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Alegreya Sans Pomeri"; src: url("AlegreyaSansPomeri/AlegreyaSansPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Alegreya Sans Pomeri"; src: url("AlegreyaSansPomeri/AlegreyaSansPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Alegreya Sans Pomeri"; src: url("AlegreyaSansPomeri/AlegreyaSansPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Anton Pomeri"; src: url("AntonPomeri/AntonPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Archivo Black Pomeri"; src: url("ArchivoBlackPomeri/ArchivoBlackPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Alichor"; src: url("Alichor/Alichor-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Alichor"; src: url("Alichor/Alichor-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Alichor"; src: url("Alichor/Alichor-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Alichor"; src: url("Alichor/Alichor-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Arghanj Khwa"; src: url("ArghanjKhwa/ArghanjKhwa-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Arghanj Khwa"; src: url("ArghanjKhwa/ArghanjKhwa-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Argo"; src: url("Argo/Argo-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Argo"; src: url("Argo/Argo-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Argo"; src: url("Argo/Argo-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Argo"; src: url("Argo/Argo-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Argo Sans"; src: url("ArgoSans/ArgoSans-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Argo Sans"; src: url("ArgoSans/ArgoSans-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Argo Sans"; src: url("ArgoSans/ArgoSans-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Argo Sans"; src: url("ArgoSans/ArgoSans-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Atkinson Hyperlegible Pomeri"; src: url("AtkinsonHyperlegiblePomeri/AtkinsonHyperlegiblePomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Atkinson Hyperlegible Pomeri"; src: url("AtkinsonHyperlegiblePomeri/AtkinsonHyperlegiblePomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Atkinson Hyperlegible Pomeri"; src: url("AtkinsonHyperlegiblePomeri/AtkinsonHyperlegiblePomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Atkinson Hyperlegible Pomeri"; src: url("AtkinsonHyperlegiblePomeri/AtkinsonHyperlegiblePomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Bachor"; src: url("Bachor/Bachor-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Bachor"; src: url("Bachor/Bachor-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Bachor"; src: url("Bachor/Bachor-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Bachor"; src: url("Bachor/Bachor-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Barlow Condensed Pomeri"; src: url("BarlowCondensedPomeri/BarlowCondensedPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Barlow Condensed Pomeri"; src: url("BarlowCondensedPomeri/BarlowCondensedPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Barlow Condensed Pomeri"; src: url("BarlowCondensedPomeri/BarlowCondensedPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Barlow Condensed Pomeri"; src: url("BarlowCondensedPomeri/BarlowCondensedPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Barlow Pomeri"; src: url("BarlowPomeri/BarlowPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Barlow Pomeri"; src: url("BarlowPomeri/BarlowPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Barlow Pomeri"; src: url("BarlowPomeri/BarlowPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Barlow Pomeri"; src: url("BarlowPomeri/BarlowPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Barlow Semi Condensed Pomeri"; src: url("BarlowSemiCondensedPomeri/BarlowSemiCondensedPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Barlow Semi Condensed Pomeri"; src: url("BarlowSemiCondensedPomeri/BarlowSemiCondensedPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Barlow Semi Condensed Pomeri"; src: url("BarlowSemiCondensedPomeri/BarlowSemiCondensedPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Barlow Semi Condensed Pomeri"; src: url("BarlowSemiCondensedPomeri/BarlowSemiCondensedPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Baharak"; src: url("Baharak/Baharak-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Baharak"; src: url("Baharak/Baharak-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Baharak"; src: url("Baharak/Baharak-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Baharak"; src: url("Baharak/Baharak-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Baldir"; src: url("Baldir/Baldir-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Baldir"; src: url("Baldir/Baldir-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Bartang"; src: url("Bartang/Bartang-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Bartang"; src: url("Bartang/Bartang-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Bartang"; src: url("Bartang/Bartang-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Bartang"; src: url("Bartang/Bartang-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Bartang Condensed"; src: url("BartangCondensed/BartangCondensed-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Bartang Condensed"; src: url("BartangCondensed/BartangCondensed-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Bartang Condensed"; src: url("BartangCondensed/BartangCondensed-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Bartang Condensed"; src: url("BartangCondensed/BartangCondensed-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Bartang Alternates"; src: url("BartangAlternates/BartangAlternates-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Bartang Alternates"; src: url("BartangAlternates/BartangAlternates-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Bartang Alternates"; src: url("BartangAlternates/BartangAlternates-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Bartang Alternates"; src: url("BartangAlternates/BartangAlternates-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Baskervville Pomeri"; src: url("BaskervvillePomeri/BaskervvillePomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Baskervville Pomeri"; src: url("BaskervvillePomeri/BaskervvillePomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Baskervville Pomeri"; src: url("BaskervvillePomeri/BaskervvillePomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Baskervville Pomeri"; src: url("BaskervvillePomeri/BaskervvillePomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Be Vietnam Pro Pomeri"; src: url("BeVietnamProPomeri/BeVietnamProPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Be Vietnam Pro Pomeri"; src: url("BeVietnamProPomeri/BeVietnamProPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Be Vietnam Pro Pomeri"; src: url("BeVietnamProPomeri/BeVietnamProPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Be Vietnam Pro Pomeri"; src: url("BeVietnamProPomeri/BeVietnamProPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Bodoni Moda Pomeri"; src: url("BodoniModaPomeri/BodoniModaPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Bodoni Moda Pomeri"; src: url("BodoniModaPomeri/BodoniModaPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Bodoni Moda Pomeri"; src: url("BodoniModaPomeri/BodoniModaPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Bodoni Moda Pomeri"; src: url("BodoniModaPomeri/BodoniModaPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Bricolage Grotesque Pomeri"; src: url("BricolageGrotesquePomeri/BricolageGrotesquePomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Bricolage Grotesque Pomeri"; src: url("BricolageGrotesquePomeri/BricolageGrotesquePomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Caveat Pomeri"; src: url("CaveatPomeri/CaveatPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Caveat Pomeri"; src: url("CaveatPomeri/CaveatPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Cinzel Pomeri"; src: url("CinzelPomeri/CinzelPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Cinzel Pomeri"; src: url("CinzelPomeri/CinzelPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Cormorant Garamond Pomeri"; src: url("CormorantGaramondPomeri/CormorantGaramondPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Cormorant Garamond Pomeri"; src: url("CormorantGaramondPomeri/CormorantGaramondPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Cormorant Garamond Pomeri"; src: url("CormorantGaramondPomeri/CormorantGaramondPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Cormorant Garamond Pomeri"; src: url("CormorantGaramondPomeri/CormorantGaramondPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Cormorant Pomeri"; src: url("CormorantPomeri/CormorantPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Cormorant Pomeri"; src: url("CormorantPomeri/CormorantPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Cormorant Pomeri"; src: url("CormorantPomeri/CormorantPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Cormorant Pomeri"; src: url("CormorantPomeri/CormorantPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Bostan"; src: url("Bostan/Bostan-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Bostan"; src: url("Bostan/Bostan-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Bostan"; src: url("Bostan/Bostan-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Bostan"; src: url("Bostan/Bostan-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Burungsal"; src: url("Burungsal/Burungsal-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Burungsal"; src: url("Burungsal/Burungsal-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Buyluk"; src: url("Buyluk/Buyluk-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Buyluk"; src: url("Buyluk/Buyluk-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Courier Prime Pomeri"; src: url("CourierPrimePomeri/CourierPrimePomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Courier Prime Pomeri"; src: url("CourierPrimePomeri/CourierPrimePomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Courier Prime Pomeri"; src: url("CourierPrimePomeri/CourierPrimePomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
@@ -71,160 +56,110 @@
 @font-face { font-family: "Crimson Pro Pomeri"; src: url("CrimsonProPomeri/CrimsonProPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Crimson Pro Pomeri"; src: url("CrimsonProPomeri/CrimsonProPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Crimson Pro Pomeri"; src: url("CrimsonProPomeri/CrimsonProPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "DM Mono Pomeri"; src: url("DMMonoPomeri/DMMonoPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "DM Mono Pomeri"; src: url("DMMonoPomeri/DMMonoPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "DM Sans Pomeri"; src: url("DMSansPomeri/DMSansPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "DM Sans Pomeri"; src: url("DMSansPomeri/DMSansPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "DM Sans Pomeri"; src: url("DMSansPomeri/DMSansPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "DM Sans Pomeri"; src: url("DMSansPomeri/DMSansPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Dafdar"; src: url("Dafdar/Dafdar-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Dafdar"; src: url("Dafdar/Dafdar-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Darayim"; src: url("Darayim/Darayim-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Darayim"; src: url("Darayim/Darayim-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Darayim"; src: url("Darayim/Darayim-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Darayim"; src: url("Darayim/Darayim-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Darmorakht"; src: url("Darmorakht/Darmorakht-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Darmorakht"; src: url("Darmorakht/Darmorakht-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Darmorakht"; src: url("Darmorakht/Darmorakht-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Darmorakht"; src: url("Darmorakht/Darmorakht-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Darwoz"; src: url("Darwoz/Darwoz-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Darwoz"; src: url("Darwoz/Darwoz-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Darwoz"; src: url("Darwoz/Darwoz-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Darwoz"; src: url("Darwoz/Darwoz-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Darwoz Mono"; src: url("DarwozMono/DarwozMono-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Darwoz Mono"; src: url("DarwozMono/DarwozMono-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "EB Garamond Pomeri"; src: url("EBGaramondPomeri/EBGaramondPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "EB Garamond Pomeri"; src: url("EBGaramondPomeri/EBGaramondPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "EB Garamond Pomeri"; src: url("EBGaramondPomeri/EBGaramondPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "EB Garamond Pomeri"; src: url("EBGaramondPomeri/EBGaramondPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Epilogue Pomeri"; src: url("EpiloguePomeri/EpiloguePomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Epilogue Pomeri"; src: url("EpiloguePomeri/EpiloguePomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Epilogue Pomeri"; src: url("EpiloguePomeri/EpiloguePomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Epilogue Pomeri"; src: url("EpiloguePomeri/EpiloguePomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Exo 2 Pomeri"; src: url("Exo2Pomeri/Exo2Pomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Exo 2 Pomeri"; src: url("Exo2Pomeri/Exo2Pomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Exo 2 Pomeri"; src: url("Exo2Pomeri/Exo2Pomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Exo 2 Pomeri"; src: url("Exo2Pomeri/Exo2Pomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Datung"; src: url("Datung/Datung-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Datung"; src: url("Datung/Datung-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Datung"; src: url("Datung/Datung-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Datung"; src: url("Datung/Datung-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Exo Pomeri"; src: url("ExoPomeri/ExoPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Exo Pomeri"; src: url("ExoPomeri/ExoPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Exo Pomeri"; src: url("ExoPomeri/ExoPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Exo Pomeri"; src: url("ExoPomeri/ExoPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Figtree Pomeri"; src: url("FigtreePomeri/FigtreePomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Figtree Pomeri"; src: url("FigtreePomeri/FigtreePomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Figtree Pomeri"; src: url("FigtreePomeri/FigtreePomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Figtree Pomeri"; src: url("FigtreePomeri/FigtreePomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Fraunces Pomeri"; src: url("FrauncesPomeri/FrauncesPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Fraunces Pomeri"; src: url("FrauncesPomeri/FrauncesPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Fraunces Pomeri"; src: url("FrauncesPomeri/FrauncesPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Fraunces Pomeri"; src: url("FrauncesPomeri/FrauncesPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Fredoka Pomeri"; src: url("FredokaPomeri/FredokaPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Fredoka Pomeri"; src: url("FredokaPomeri/FredokaPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Geist Mono Pomeri"; src: url("GeistMonoPomeri/GeistMonoPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Geist Mono Pomeri"; src: url("GeistMonoPomeri/GeistMonoPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Geist Mono Pomeri"; src: url("GeistMonoPomeri/GeistMonoPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Geist Mono Pomeri"; src: url("GeistMonoPomeri/GeistMonoPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Geist Pomeri"; src: url("GeistPomeri/GeistPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Geist Pomeri"; src: url("GeistPomeri/GeistPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Geist Pomeri"; src: url("GeistPomeri/GeistPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Geist Pomeri"; src: url("GeistPomeri/GeistPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Fayzabad"; src: url("Fayzabad/Fayzabad-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Fayzabad"; src: url("Fayzabad/Fayzabad-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Fayzabad"; src: url("Fayzabad/Fayzabad-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Fayzabad"; src: url("Fayzabad/Fayzabad-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Geologica Pomeri"; src: url("GeologicaPomeri/GeologicaPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Geologica Pomeri"; src: url("GeologicaPomeri/GeologicaPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Ghund"; src: url("Ghund/Ghund-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Ghund"; src: url("Ghund/Ghund-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Ghund"; src: url("Ghund/Ghund-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Ghund"; src: url("Ghund/Ghund-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Ghund Tight"; src: url("GhundTight/GhundTight-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Ghund Tight"; src: url("GhundTight/GhundTight-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Ghund Tight"; src: url("GhundTight/GhundTight-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Ghund Tight"; src: url("GhundTight/GhundTight-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Great Vibes Pomeri"; src: url("GreatVibesPomeri/GreatVibesPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Hanken Grotesk Pomeri"; src: url("HankenGroteskPomeri/HankenGroteskPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Hanken Grotesk Pomeri"; src: url("HankenGroteskPomeri/HankenGroteskPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Hanken Grotesk Pomeri"; src: url("HankenGroteskPomeri/HankenGroteskPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Hanken Grotesk Pomeri"; src: url("HankenGroteskPomeri/HankenGroteskPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Inconsolata Pomeri"; src: url("InconsolataPomeri/InconsolataPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Inconsolata Pomeri"; src: url("InconsolataPomeri/InconsolataPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Indie Flower Pomeri"; src: url("IndieFlowerPomeri/IndieFlowerPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Instrument Sans Pomeri"; src: url("InstrumentSansPomeri/InstrumentSansPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Instrument Sans Pomeri"; src: url("InstrumentSansPomeri/InstrumentSansPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Instrument Sans Pomeri"; src: url("InstrumentSansPomeri/InstrumentSansPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Instrument Sans Pomeri"; src: url("InstrumentSansPomeri/InstrumentSansPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Instrument Serif Pomeri"; src: url("InstrumentSerifPomeri/InstrumentSerifPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Instrument Serif Pomeri"; src: url("InstrumentSerifPomeri/InstrumentSerifPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Ishkashim"; src: url("Ishkashim/Ishkashim-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Ishkashim"; src: url("Ishkashim/Ishkashim-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Ishkashim"; src: url("Ishkashim/Ishkashim-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Ishkashim"; src: url("Ishkashim/Ishkashim-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Jost Pomeri"; src: url("JostPomeri/JostPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Jost Pomeri"; src: url("JostPomeri/JostPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Jost Pomeri"; src: url("JostPomeri/JostPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Jost Pomeri"; src: url("JostPomeri/JostPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Iskashim"; src: url("Iskashim/Iskashim-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Iskashim"; src: url("Iskashim/Iskashim-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Iskashim"; src: url("Iskashim/Iskashim-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Iskashim"; src: url("Iskashim/Iskashim-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Jurm"; src: url("Jurm/Jurm-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Kharagh"; src: url("Kharagh/Kharagh-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Kharagh"; src: url("Kharagh/Kharagh-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Kharagh"; src: url("Kharagh/Kharagh-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Kharagh"; src: url("Kharagh/Kharagh-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Khash"; src: url("Khash/Khash-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Khash"; src: url("Khash/Khash-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Khash"; src: url("Khash/Khash-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Khash"; src: url("Khash/Khash-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Khwahan"; src: url("Khwahan/Khwahan-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Khwahan"; src: url("Khwahan/Khwahan-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Khwahan Mono"; src: url("KhwahanMono/KhwahanMono-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Khwahan Mono"; src: url("KhwahanMono/KhwahanMono-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Khwahan Mono"; src: url("KhwahanMono/KhwahanMono-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Khwahan Mono"; src: url("KhwahanMono/KhwahanMono-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Kilik"; src: url("Kilik/Kilik-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Kilik"; src: url("Kilik/Kilik-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Kilik"; src: url("Kilik/Kilik-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Kilik"; src: url("Kilik/Kilik-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Kilik Display"; src: url("KilikDisplay/KilikDisplay-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Kilik Display"; src: url("KilikDisplay/KilikDisplay-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Kilik Display"; src: url("KilikDisplay/KilikDisplay-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Kilik Display"; src: url("KilikDisplay/KilikDisplay-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Kishm"; src: url("Kishm/Kishm-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Kishm"; src: url("Kishm/Kishm-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Kishm"; src: url("Kishm/Kishm-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Kishm"; src: url("Kishm/Kishm-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Kogoshluk"; src: url("Kogoshluk/Kogoshluk-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Kuf Ab"; src: url("KufAb/KufAb-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Kuf Ab"; src: url("KufAb/KufAb-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Kuf Ab"; src: url("KufAb/KufAb-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Kuf Ab"; src: url("KufAb/KufAb-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Kuhistan"; src: url("Kuhistan/Kuhistan-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Kuhistan"; src: url("Kuhistan/Kuhistan-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Kuhistan"; src: url("Kuhistan/Kuhistan-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Kuhistan"; src: url("Kuhistan/Kuhistan-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Kuronat Munjan"; src: url("KuronatMunjan/KuronatMunjan-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Kuronat Munjan"; src: url("KuronatMunjan/KuronatMunjan-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Kuronat Munjan"; src: url("KuronatMunjan/KuronatMunjan-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Kuronat Munjan"; src: url("KuronatMunjan/KuronatMunjan-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Lal"; src: url("Lal/Lal-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Lal"; src: url("Lal/Lal-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Lal"; src: url("Lal/Lal-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Lal"; src: url("Lal/Lal-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Manrope Pomeri"; src: url("ManropePomeri/ManropePomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Manrope Pomeri"; src: url("ManropePomeri/ManropePomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Montserrat Alternates Pomeri"; src: url("MontserratAlternatesPomeri/MontserratAlternatesPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Montserrat Alternates Pomeri"; src: url("MontserratAlternatesPomeri/MontserratAlternatesPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Montserrat Alternates Pomeri"; src: url("MontserratAlternatesPomeri/MontserratAlternatesPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Montserrat Alternates Pomeri"; src: url("MontserratAlternatesPomeri/MontserratAlternatesPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Montserrat Pomeri"; src: url("MontserratPomeri/MontserratPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Montserrat Pomeri"; src: url("MontserratPomeri/MontserratPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Montserrat Pomeri"; src: url("MontserratPomeri/MontserratPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Montserrat Pomeri"; src: url("MontserratPomeri/MontserratPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Mulish Pomeri"; src: url("MulishPomeri/MulishPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Mulish Pomeri"; src: url("MulishPomeri/MulishPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Mulish Pomeri"; src: url("MulishPomeri/MulishPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Mulish Pomeri"; src: url("MulishPomeri/MulishPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Murgab"; src: url("Murgab/Murgab-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Murgab"; src: url("Murgab/Murgab-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Murgab"; src: url("Murgab/Murgab-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Murgab"; src: url("Murgab/Murgab-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Murgab Condensed"; src: url("MurgabCondensed/MurgabCondensed-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Murgab Condensed"; src: url("MurgabCondensed/MurgabCondensed-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Murgab Condensed"; src: url("MurgabCondensed/MurgabCondensed-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Murgab Condensed"; src: url("MurgabCondensed/MurgabCondensed-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Murgab Mono"; src: url("MurgabMono/MurgabMono-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Murgab Mono"; src: url("MurgabMono/MurgabMono-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Murgab Mono"; src: url("MurgabMono/MurgabMono-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Murgab Mono"; src: url("MurgabMono/MurgabMono-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Nunito Pomeri"; src: url("NunitoPomeri/NunitoPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Nunito Pomeri"; src: url("NunitoPomeri/NunitoPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Nunito Pomeri"; src: url("NunitoPomeri/NunitoPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Nunito Pomeri"; src: url("NunitoPomeri/NunitoPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Nunito Sans Pomeri"; src: url("NunitoSansPomeri/NunitoSansPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Nunito Sans Pomeri"; src: url("NunitoSansPomeri/NunitoSansPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Nunito Sans Pomeri"; src: url("NunitoSansPomeri/NunitoSansPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Nunito Sans Pomeri"; src: url("NunitoSansPomeri/NunitoSansPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Onest Pomeri"; src: url("OnestPomeri/OnestPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Onest Pomeri"; src: url("OnestPomeri/OnestPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Oswald Pomeri"; src: url("OswaldPomeri/OswaldPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Oswald Pomeri"; src: url("OswaldPomeri/OswaldPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Outfit Pomeri"; src: url("OutfitPomeri/OutfitPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Outfit Pomeri"; src: url("OutfitPomeri/OutfitPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Pacifico Pomeri"; src: url("PacificoPomeri/PacificoPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Maimay"; src: url("Maimay/Maimay-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Maimay"; src: url("Maimay/Maimay-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Maimay"; src: url("Maimay/Maimay-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Maimay"; src: url("Maimay/Maimay-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mariang"; src: url("Mariang/Mariang-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mariang"; src: url("Mariang/Mariang-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Murghob"; src: url("Murghob/Murghob-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Murghob"; src: url("Murghob/Murghob-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Murghob"; src: url("Murghob/Murghob-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Murghob"; src: url("Murghob/Murghob-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Murghob Tight"; src: url("MurghobTight/MurghobTight-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Murghob Tight"; src: url("MurghobTight/MurghobTight-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Murghob Tight"; src: url("MurghobTight/MurghobTight-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Murghob Tight"; src: url("MurghobTight/MurghobTight-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Nurawat"; src: url("Nurawat/Nurawat-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Nurawat"; src: url("Nurawat/Nurawat-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Nurawat"; src: url("Nurawat/Nurawat-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Nurawat"; src: url("Nurawat/Nurawat-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Pamiri"; src: url("Pamiri/Pamiri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Pamiri"; src: url("Pamiri/Pamiri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Pamiri"; src: url("Pamiri/Pamiri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Pamiri"; src: url("Pamiri/Pamiri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Patrick Hand Pomeri"; src: url("PatrickHandPomeri/PatrickHandPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Plus Jakarta Sans Pomeri"; src: url("PlusJakartaSansPomeri/PlusJakartaSansPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Plus Jakarta Sans Pomeri"; src: url("PlusJakartaSansPomeri/PlusJakartaSansPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Plus Jakarta Sans Pomeri"; src: url("PlusJakartaSansPomeri/PlusJakartaSansPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Plus Jakarta Sans Pomeri"; src: url("PlusJakartaSansPomeri/PlusJakartaSansPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Pomeri"; src: url("Pomeri/Pomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Pomeri"; src: url("Pomeri/Pomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Pomeri"; src: url("Pomeri/Pomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Pomeri"; src: url("Pomeri/Pomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Pomeri Code"; src: url("PomeriCode/PomeriCode-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Pomeri Code"; src: url("PomeriCode/PomeriCode-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Pomeri Dev Mono"; src: url("PomeriDevMono/PomeriDevMono-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Pomeri Dev Mono"; src: url("PomeriDevMono/PomeriDevMono-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Pomeri Dev Mono"; src: url("PomeriDevMono/PomeriDevMono-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Pomeri Dev Mono"; src: url("PomeriDevMono/PomeriDevMono-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Pomeri Gothic"; src: url("PomeriGothic/PomeriGothic-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Pomeri Gothic"; src: url("PomeriGothic/PomeriGothic-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Pomeri Gothic"; src: url("PomeriGothic/PomeriGothic-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Pomeri Gothic"; src: url("PomeriGothic/PomeriGothic-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Pomeri Highway Sans"; src: url("PomeriHighwaySans/PomeriHighwaySans-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Pomeri Highway Sans"; src: url("PomeriHighwaySans/PomeriHighwaySans-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Pomeri Highway Sans"; src: url("PomeriHighwaySans/PomeriHighwaySans-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Pomeri Highway Sans"; src: url("PomeriHighwaySans/PomeriHighwaySans-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Pomeri Book"; src: url("PomeriBook/PomeriBook-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Pomeri Book"; src: url("PomeriBook/PomeriBook-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Pomeri Book"; src: url("PomeriBook/PomeriBook-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Pomeri Book"; src: url("PomeriBook/PomeriBook-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Pomeri Modern Serif"; src: url("PomeriModernSerif/PomeriModernSerif-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Pomeri Modern Serif"; src: url("PomeriModernSerif/PomeriModernSerif-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Pomeri Modern Serif"; src: url("PomeriModernSerif/PomeriModernSerif-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
@@ -233,10 +168,6 @@
 @font-face { font-family: "Pomeri Novel Serif"; src: url("PomeriNovelSerif/PomeriNovelSerif-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Pomeri Novel Serif"; src: url("PomeriNovelSerif/PomeriNovelSerif-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Pomeri Novel Serif"; src: url("PomeriNovelSerif/PomeriNovelSerif-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Pomeri Plain Serif"; src: url("PomeriPlainSerif/PomeriPlainSerif-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Pomeri Plain Serif"; src: url("PomeriPlainSerif/PomeriPlainSerif-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Pomeri Plain Serif"; src: url("PomeriPlainSerif/PomeriPlainSerif-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Pomeri Plain Serif"; src: url("PomeriPlainSerif/PomeriPlainSerif-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Pomeri Reading Serif"; src: url("PomeriReadingSerif/PomeriReadingSerif-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Pomeri Reading Serif"; src: url("PomeriReadingSerif/PomeriReadingSerif-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Pomeri Reading Serif"; src: url("PomeriReadingSerif/PomeriReadingSerif-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
@@ -247,26 +178,22 @@
 @font-face { font-family: "Porshinev"; src: url("Porshinev/Porshinev-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Porshinev"; src: url("Porshinev/Porshinev-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Porshinev"; src: url("Porshinev/Porshinev-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Public Sans Pomeri"; src: url("PublicSansPomeri/PublicSansPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Public Sans Pomeri"; src: url("PublicSansPomeri/PublicSansPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Public Sans Pomeri"; src: url("PublicSansPomeri/PublicSansPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Public Sans Pomeri"; src: url("PublicSansPomeri/PublicSansPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Red Hat Display Pomeri"; src: url("RedHatDisplayPomeri/RedHatDisplayPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Red Hat Display Pomeri"; src: url("RedHatDisplayPomeri/RedHatDisplayPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Red Hat Display Pomeri"; src: url("RedHatDisplayPomeri/RedHatDisplayPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Red Hat Display Pomeri"; src: url("RedHatDisplayPomeri/RedHatDisplayPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Red Hat Text Pomeri"; src: url("RedHatTextPomeri/RedHatTextPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Red Hat Text Pomeri"; src: url("RedHatTextPomeri/RedHatTextPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Red Hat Text Pomeri"; src: url("RedHatTextPomeri/RedHatTextPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Red Hat Text Pomeri"; src: url("RedHatTextPomeri/RedHatTextPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Raghistan"; src: url("Raghistan/Raghistan-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Raghistan"; src: url("Raghistan/Raghistan-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Rankul"; src: url("Rankul/Rankul-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Rankul"; src: url("Rankul/Rankul-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Rankul"; src: url("Rankul/Rankul-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Rankul"; src: url("Rankul/Rankul-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Rankul Mono"; src: url("RankulMono/RankulMono-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Rankul Mono"; src: url("RankulMono/RankulMono-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Raskam"; src: url("Raskam/Raskam-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Raskam"; src: url("Raskam/Raskam-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Raskam"; src: url("Raskam/Raskam-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Raskam"; src: url("Raskam/Raskam-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Rethink Sans Pomeri"; src: url("RethinkSansPomeri/RethinkSansPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Rethink Sans Pomeri"; src: url("RethinkSansPomeri/RethinkSansPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Rethink Sans Pomeri"; src: url("RethinkSansPomeri/RethinkSansPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Rethink Sans Pomeri"; src: url("RethinkSansPomeri/RethinkSansPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Rubik Pomeri"; src: url("RubikPomeri/RubikPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Rubik Pomeri"; src: url("RubikPomeri/RubikPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Rubik Pomeri"; src: url("RubikPomeri/RubikPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Rubik Pomeri"; src: url("RubikPomeri/RubikPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Rushan"; src: url("Rushan/Rushan-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Rushan"; src: url("Rushan/Rushan-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Rushan"; src: url("Rushan/Rushan-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
@@ -275,10 +202,22 @@
 @font-face { font-family: "Sarez"; src: url("Sarez/Sarez-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Sarez"; src: url("Sarez/Sarez-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Sarez"; src: url("Sarez/Sarez-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Schibsted Grotesk Pomeri"; src: url("SchibstedGroteskPomeri/SchibstedGroteskPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Schibsted Grotesk Pomeri"; src: url("SchibstedGroteskPomeri/SchibstedGroteskPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Schibsted Grotesk Pomeri"; src: url("SchibstedGroteskPomeri/SchibstedGroteskPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Schibsted Grotesk Pomeri"; src: url("SchibstedGroteskPomeri/SchibstedGroteskPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Sariqol"; src: url("Sariqol/Sariqol-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Sariqol"; src: url("Sariqol/Sariqol-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Sariqol"; src: url("Sariqol/Sariqol-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Sariqol"; src: url("Sariqol/Sariqol-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Shahri Buzurg"; src: url("ShahriBuzurg/ShahriBuzurg-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Shahri Buzurg"; src: url("ShahriBuzurg/ShahriBuzurg-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Shahri Buzurg"; src: url("ShahriBuzurg/ShahriBuzurg-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Shahri Buzurg"; src: url("ShahriBuzurg/ShahriBuzurg-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Shikay"; src: url("Shikay/Shikay-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Shikay"; src: url("Shikay/Shikay-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Shikay"; src: url("Shikay/Shikay-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Shikay"; src: url("Shikay/Shikay-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Shikay Text"; src: url("ShikayText/ShikayText-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Shikay Text"; src: url("ShikayText/ShikayText-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Shikay Text"; src: url("ShikayText/ShikayText-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Shikay Text"; src: url("ShikayText/ShikayText-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Shohi Tirandoz"; src: url("ShohiTirandoz/ShohiTirandoz-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Shohi Tirandoz"; src: url("ShohiTirandoz/ShohiTirandoz-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Shohi Tirandoz"; src: url("ShohiTirandoz/ShohiTirandoz-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
@@ -287,44 +226,64 @@
 @font-face { font-family: "Shokhdara"; src: url("Shokhdara/Shokhdara-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Shokhdara"; src: url("Shokhdara/Shokhdara-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Shokhdara"; src: url("Shokhdara/Shokhdara-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Shokhdara Mono"; src: url("ShokhdaraMono/ShokhdaraMono-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Shokhdara Mono"; src: url("ShokhdaraMono/ShokhdaraMono-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Shughnan"; src: url("Shughnan/Shughnan-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Shughnan"; src: url("Shughnan/Shughnan-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Shughnan"; src: url("Shughnan/Shughnan-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Shughnan"; src: url("Shughnan/Shughnan-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Smooch Sans Pomeri"; src: url("SmoochSansPomeri/SmoochSansPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Smooch Sans Pomeri"; src: url("SmoochSansPomeri/SmoochSansPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Shuhada"; src: url("Shuhada/Shuhada-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Shuhada"; src: url("Shuhada/Shuhada-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Sofia Sans Pomeri"; src: url("SofiaSansPomeri/SofiaSansPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Sofia Sans Pomeri"; src: url("SofiaSansPomeri/SofiaSansPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Sofia Sans Pomeri"; src: url("SofiaSansPomeri/SofiaSansPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Sofia Sans Pomeri"; src: url("SofiaSansPomeri/SofiaSansPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Sora Pomeri"; src: url("SoraPomeri/SoraPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Sora Pomeri"; src: url("SoraPomeri/SoraPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Space Grotesk Pomeri"; src: url("SpaceGroteskPomeri/SpaceGroteskPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Space Grotesk Pomeri"; src: url("SpaceGroteskPomeri/SpaceGroteskPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Space Mono Pomeri"; src: url("SpaceMonoPomeri/SpaceMonoPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Space Mono Pomeri"; src: url("SpaceMonoPomeri/SpaceMonoPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Space Mono Pomeri"; src: url("SpaceMonoPomeri/SpaceMonoPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Space Mono Pomeri"; src: url("SpaceMonoPomeri/SpaceMonoPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Subashi"; src: url("Subashi/Subashi-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Subashi"; src: url("Subashi/Subashi-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Subashi"; src: url("Subashi/Subashi-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Subashi"; src: url("Subashi/Subashi-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Suchon"; src: url("Suchon/Suchon-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Suchon"; src: url("Suchon/Suchon-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Suchon"; src: url("Suchon/Suchon-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Suchon"; src: url("Suchon/Suchon-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Suchon Code"; src: url("SuchonCode/SuchonCode-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Suchon Code"; src: url("SuchonCode/SuchonCode-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Suchon Condensed"; src: url("SuchonCondensed/SuchonCondensed-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Suchon Condensed"; src: url("SuchonCondensed/SuchonCondensed-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Suchon Condensed"; src: url("SuchonCondensed/SuchonCondensed-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Suchon Condensed"; src: url("SuchonCondensed/SuchonCondensed-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Syne Pomeri"; src: url("SynePomeri/SynePomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Syne Pomeri"; src: url("SynePomeri/SynePomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Titillium Web Pomeri"; src: url("TitilliumWebPomeri/TitilliumWebPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Titillium Web Pomeri"; src: url("TitilliumWebPomeri/TitilliumWebPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Titillium Web Pomeri"; src: url("TitilliumWebPomeri/TitilliumWebPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Titillium Web Pomeri"; src: url("TitilliumWebPomeri/TitilliumWebPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Tagab"; src: url("Tagab/Tagab-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Tagab"; src: url("Tagab/Tagab-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Tagab"; src: url("Tagab/Tagab-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Tagab"; src: url("Tagab/Tagab-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Tagarma"; src: url("Tagarma/Tagarma-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Tagarma"; src: url("Tagarma/Tagarma-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Tagarma"; src: url("Tagarma/Tagarma-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Tagarma"; src: url("Tagarma/Tagarma-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Tagarma Mono"; src: url("TagarmaMono/TagarmaMono-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Tagarma Mono"; src: url("TagarmaMono/TagarmaMono-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Tagarma Mono"; src: url("TagarmaMono/TagarmaMono-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Tagarma Mono"; src: url("TagarmaMono/TagarmaMono-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Tishkan"; src: url("Tishkan/Tishkan-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Tishkan"; src: url("Tishkan/Tishkan-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Tishkan"; src: url("Tishkan/Tishkan-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Tishkan"; src: url("Tishkan/Tishkan-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Tiznap"; src: url("Tiznap/Tiznap-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Tiznap"; src: url("Tiznap/Tiznap-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Tiznap"; src: url("Tiznap/Tiznap-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Tiznap"; src: url("Tiznap/Tiznap-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Tusyan"; src: url("Tusyan/Tusyan-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Tusyan"; src: url("Tusyan/Tusyan-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Tusyan"; src: url("Tusyan/Tusyan-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Tusyan"; src: url("Tusyan/Tusyan-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Unbounded Pomeri"; src: url("UnboundedPomeri/UnboundedPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Unbounded Pomeri"; src: url("UnboundedPomeri/UnboundedPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Urbanist Pomeri"; src: url("UrbanistPomeri/UrbanistPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Urbanist Pomeri"; src: url("UrbanistPomeri/UrbanistPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Urbanist Pomeri"; src: url("UrbanistPomeri/UrbanistPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Urbanist Pomeri"; src: url("UrbanistPomeri/UrbanistPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Varshadeh"; src: url("Varshadeh/Varshadeh-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Varshadeh"; src: url("Varshadeh/Varshadeh-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Varshadeh Sans"; src: url("VarshadehSans/VarshadehSans-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Varshadeh Sans"; src: url("VarshadehSans/VarshadehSans-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Varshadeh Sans"; src: url("VarshadehSans/VarshadehSans-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Varshadeh Sans"; src: url("VarshadehSans/VarshadehSans-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Vollkorn Pomeri"; src: url("VollkornPomeri/VollkornPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Vollkorn Pomeri"; src: url("VollkornPomeri/VollkornPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Vollkorn Pomeri"; src: url("VollkornPomeri/VollkornPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
@@ -337,11 +296,52 @@
 @font-face { font-family: "Wanj"; src: url("Wanj/Wanj-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Wanj"; src: url("Wanj/Wanj-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Wanj"; src: url("Wanj/Wanj-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Wanj Condensed"; src: url("WanjCondensed/WanjCondensed-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Wanj Condensed"; src: url("WanjCondensed/WanjCondensed-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Wanj Condensed"; src: url("WanjCondensed/WanjCondensed-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Wanj Condensed"; src: url("WanjCondensed/WanjCondensed-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Wanj Mono"; src: url("WanjMono/WanjMono-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Wanj Mono"; src: url("WanjMono/WanjMono-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Wanj Mono"; src: url("WanjMono/WanjMono-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Wanj Mono"; src: url("WanjMono/WanjMono-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Wanqala"; src: url("Wanqala/Wanqala-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Wanqala"; src: url("Wanqala/Wanqala-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Wanqala"; src: url("Wanqala/Wanqala-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Wanqala"; src: url("Wanqala/Wanqala-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Work Sans Pomeri"; src: url("WorkSansPomeri/WorkSansPomeri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Work Sans Pomeri"; src: url("WorkSansPomeri/WorkSansPomeri-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Work Sans Pomeri"; src: url("WorkSansPomeri/WorkSansPomeri-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Work Sans Pomeri"; src: url("WorkSansPomeri/WorkSansPomeri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Wanqala Serif"; src: url("WanqalaSerif/WanqalaSerif-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Wanqala Serif"; src: url("WanqalaSerif/WanqalaSerif-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Wanqala Serif"; src: url("WanqalaSerif/WanqalaSerif-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Wanqala Serif"; src: url("WanqalaSerif/WanqalaSerif-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Waqia"; src: url("Waqia/Waqia-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Waqia"; src: url("Waqia/Waqia-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Warduj"; src: url("Warduj/Warduj-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Warduj"; src: url("Warduj/Warduj-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Warduj"; src: url("Warduj/Warduj-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Warduj"; src: url("Warduj/Warduj-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Yaftali Sufla"; src: url("YaftaliSufla/YaftaliSufla-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Yaftali Sufla"; src: url("YaftaliSufla/YaftaliSufla-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Yawan"; src: url("Yawan/Yawan-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Yumgan"; src: url("Yumgan/Yumgan-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Yumgan"; src: url("Yumgan/Yumgan-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Yumgan"; src: url("Yumgan/Yumgan-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Yumgan"; src: url("Yumgan/Yumgan-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Zarafshat"; src: url("Zarafshat/Zarafshat-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Zarafshat"; src: url("Zarafshat/Zarafshat-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Zarafshat"; src: url("Zarafshat/Zarafshat-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Zarafshat"; src: url("Zarafshat/Zarafshat-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Zarafshat Condensed"; src: url("ZarafshatCondensed/ZarafshatCondensed-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Zarafshat Condensed"; src: url("ZarafshatCondensed/ZarafshatCondensed-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Zarafshat Condensed"; src: url("ZarafshatCondensed/ZarafshatCondensed-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Zarafshat Condensed"; src: url("ZarafshatCondensed/ZarafshatCondensed-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Zarafshat Semi Condensed"; src: url("ZarafshatSemiCondensed/ZarafshatSemiCondensed-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Zarafshat Semi Condensed"; src: url("ZarafshatSemiCondensed/ZarafshatSemiCondensed-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Zarafshat Semi Condensed"; src: url("ZarafshatSemiCondensed/ZarafshatSemiCondensed-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Zarafshat Semi Condensed"; src: url("ZarafshatSemiCondensed/ZarafshatSemiCondensed-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Zebak"; src: url("Zebak/Zebak-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Zebak"; src: url("Zebak/Zebak-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Zebak"; src: url("Zebak/Zebak-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Zebak"; src: url("Zebak/Zebak-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Zorkul"; src: url("Zorkul/Zorkul-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Zorkul"; src: url("Zorkul/Zorkul-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Zorkul"; src: url("Zorkul/Zorkul-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Zorkul"; src: url("Zorkul/Zorkul-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }

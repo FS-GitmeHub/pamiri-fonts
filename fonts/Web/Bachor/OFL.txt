@@ -1,14 +1,14 @@
-Bachor is a Modified Version of PT Serif, extended with the New Pamiri (Pomeri) letters.
+Bachor is a Modified Version of Anton, extended with the New Pamiri (Pomeri) letters.
 New Pamiri alphabet by Faromuz Saidoshurov.
 It is released under the same SIL Open Font License 1.1 as the original, reproduced below with the
 original copyright notice. The name was changed as the licence and the original trademark notices require.
 
-Copyright (c) 2010, ParaType Ltd. (http://www.paratype.com/public),
-with Reserved Font Names "PT Sans", "PT Serif" and "ParaType".
+Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
 
-This Font Software is licensed under the SIL Open Font License, Version 1.1 
-This license is copied below, and is also available with a FAQ at: 
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
 http://scripts.sil.org/OFL
+
 
 -----------------------------------------------------------
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
